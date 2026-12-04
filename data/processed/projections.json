@@ -1,0 +1,373 @@
+{
+  "available": true,
+  "items": [
+    {
+      "kecamatan": "Banyumanik",
+      "last_year": 2025,
+      "last_pop": 144820,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        146315,
+        147903,
+        149492
+      ],
+      "proj_dens": [
+        4680.6,
+        4731.4,
+        4782.2
+      ],
+      "mape_linear": 0.16,
+      "mape_cagr": 0.16,
+      "mape_naive": 1.25
+    },
+    {
+      "kecamatan": "Candisari",
+      "last_year": 2025,
+      "last_pop": 75640,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        75887,
+        76152,
+        76416
+      ],
+      "proj_dens": [
+        11692.9,
+        11733.7,
+        11774.4
+      ],
+      "mape_linear": 0.06,
+      "mape_cagr": 0.15,
+      "mape_naive": 0.51
+    },
+    {
+      "kecamatan": "Gajahmungkur",
+      "last_year": 2025,
+      "last_pop": 56910,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        57145,
+        57327,
+        57508
+      ],
+      "proj_dens": [
+        5855.0,
+        5873.7,
+        5892.2
+      ],
+      "mape_linear": 0.24,
+      "mape_cagr": 0.24,
+      "mape_naive": 0.11
+    },
+    {
+      "kecamatan": "Gayamsari",
+      "last_year": 2025,
+      "last_pop": 71280,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        71604,
+        71932,
+        72260
+      ],
+      "proj_dens": [
+        11383.8,
+        11435.9,
+        11488.1
+      ],
+      "mape_linear": 0.01,
+      "mape_cagr": 0.05,
+      "mape_naive": 0.42
+    },
+    {
+      "kecamatan": "Genuk",
+      "last_year": 2025,
+      "last_pop": 127950,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        129928,
+        131953,
+        133979
+      ],
+      "proj_dens": [
+        4835.4,
+        4910.8,
+        4986.2
+      ],
+      "mape_linear": 0.09,
+      "mape_cagr": 0.07,
+      "mape_naive": 1.55
+    },
+    {
+      "kecamatan": "Gunungpati",
+      "last_year": 2025,
+      "last_pop": 102480,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        104262,
+        106041,
+        107819
+      ],
+      "proj_dens": [
+        1740.0,
+        1769.7,
+        1799.4
+      ],
+      "mape_linear": 0.01,
+      "mape_cagr": 0.14,
+      "mape_naive": 1.67
+    },
+    {
+      "kecamatan": "Mijen",
+      "last_year": 2025,
+      "last_pop": 86420,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        88346,
+        90299,
+        92252
+      ],
+      "proj_dens": [
+        1516.4,
+        1549.9,
+        1583.5
+      ],
+      "mape_linear": 0.08,
+      "mape_cagr": 0.04,
+      "mape_naive": 2.33
+    },
+    {
+      "kecamatan": "Ngaliyan",
+      "last_year": 2025,
+      "last_pop": 145610,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        147714,
+        149807,
+        151900
+      ],
+      "proj_dens": [
+        3301.6,
+        3348.4,
+        3395.2
+      ],
+      "mape_linear": 0.02,
+      "mape_cagr": 0.17,
+      "mape_naive": 1.33
+    },
+    {
+      "kecamatan": "Pedurungan",
+      "last_year": 2025,
+      "last_pop": 197840,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        199892,
+        201915,
+        203938
+      ],
+      "proj_dens": [
+        9028.5,
+        9119.9,
+        9211.3
+      ],
+      "mape_linear": 0.04,
+      "mape_cagr": 0.02,
+      "mape_naive": 1.05
+    },
+    {
+      "kecamatan": "Semarang Barat",
+      "last_year": 2025,
+      "last_pop": 152190,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        153284,
+        154282,
+        155280
+      ],
+      "proj_dens": [
+        6846.1,
+        6890.7,
+        6935.2
+      ],
+      "mape_linear": 0.16,
+      "mape_cagr": 0.18,
+      "mape_naive": 0.53
+    },
+    {
+      "kecamatan": "Semarang Selatan",
+      "last_year": 2025,
+      "last_pop": 63740,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        63905,
+        64053,
+        64200
+      ],
+      "proj_dens": [
+        9801.4,
+        9824.1,
+        9846.6
+      ],
+      "mape_linear": 0.07,
+      "mape_cagr": 0.0,
+      "mape_naive": 0.24
+    },
+    {
+      "kecamatan": "Semarang Tengah",
+      "last_year": 2025,
+      "last_pop": 55180,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        55095,
+        55002,
+        54909
+      ],
+      "proj_dens": [
+        11085.5,
+        11066.8,
+        11048.1
+      ],
+      "mape_linear": 0.03,
+      "mape_cagr": 0.05,
+      "mape_naive": 0.21
+    },
+    {
+      "kecamatan": "Semarang Timur",
+      "last_year": 2025,
+      "last_pop": 66920,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        67083,
+        67201,
+        67318
+      ],
+      "proj_dens": [
+        11957.8,
+        11978.8,
+        11999.6
+      ],
+      "mape_linear": 0.17,
+      "mape_cagr": 0.15,
+      "mape_naive": 0.06
+    },
+    {
+      "kecamatan": "Semarang Utara",
+      "last_year": 2025,
+      "last_pop": 119360,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        119675,
+        120027,
+        120380
+      ],
+      "proj_dens": [
+        10562.7,
+        10593.7,
+        10624.9
+      ],
+      "mape_linear": 0.08,
+      "mape_cagr": 0.14,
+      "mape_naive": 0.42
+    },
+    {
+      "kecamatan": "Tembalang",
+      "last_year": 2025,
+      "last_pop": 196410,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        200399,
+        204448,
+        208497
+      ],
+      "proj_dens": [
+        4925.0,
+        5024.5,
+        5124.0
+      ],
+      "mape_linear": 0.08,
+      "mape_cagr": 0.05,
+      "mape_naive": 2.08
+    },
+    {
+      "kecamatan": "Tugu",
+      "last_year": 2025,
+      "last_pop": 33890,
+      "proj_years": [
+        2026,
+        2027,
+        2028
+      ],
+      "proj_pop": [
+        34199,
+        34514,
+        34829
+      ],
+      "proj_dens": [
+        1134.3,
+        1144.7,
+        1155.2
+      ],
+      "mape_linear": 0.04,
+      "mape_cagr": 0.05,
+      "mape_naive": 0.89
+    }
+  ]
+}

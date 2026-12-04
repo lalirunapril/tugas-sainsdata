@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MSME Location Intelligence Semarang</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail" aria-label="Sidebar navigasi">
+    <div class="rail-brand">
+      <div class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 36 36" width="34" height="34">
+          <defs>
+            <linearGradient id="lgBrand" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#c084fc"/>
+              <stop offset="100%" stop-color="#7c3aed"/>
+            </linearGradient>
+          </defs>
+          <rect width="36" height="36" rx="10" fill="url(#lgBrand)"/>
+          <path d="M18 7c-4.4 0-8 3.4-8 7.7 0 5.8 8 14.3 8 14.3s8-8.5 8-14.3C26 10.4 22.4 7 18 7zm0 10.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="#fff"/>
+        </svg>
+      </div>
+      <div>
+        <div class="brand-title">MSME Intel</div>
+        <div class="brand-sub">Kota Semarang · 16 Kecamatan</div>
+      </div>
+    </div>
+
+    <nav id="nav" class="rail-nav" aria-label="Navigasi analitik">
+      <button data-tab="deskriptif" class="on"><span class="nav-idx">01</span><span>Deskriptif</span></button>
+      <button data-tab="diagnostik"><span class="nav-idx">02</span><span>Diagnostik</span></button>
+      <button data-tab="prediktif"><span class="nav-idx">03</span><span>Prediktif</span></button>
+      <button data-tab="preskriptif"><span class="nav-idx">04</span><span>Preskriptif</span></button>
+      <button data-tab="metode"><span class="nav-idx">05</span><span>Data &amp; Metode</span></button>
+    </nav>
+
+    <div class="rail-foot">
+      <div class="coverage-chip" id="coverageChip">16 Kecamatan · Data Aktif</div>
+      <button class="theme-btn" id="themeBtn" aria-label="Ganti mode terang atau gelap">◐ Mode Gelap</button>
+    </div>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="filter-bar">
+        <div class="filter-group">
+          <span class="filter-lbl">Jenis Usaha F&amp;B</span>
+          <div class="seg-pills" id="jenisPills" role="group" aria-label="Pilih jenis usaha F&amp;B">
+            <button type="button" data-jenis="kafe" class="on">Kedai Kopi / Kafe</button>
+            <button type="button" data-jenis="warung">Warung / Resto Kecil</button>
+            <button type="button" data-jenis="minuman">Minuman / Jajanan</button>
+          </div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-lbl">Target Segmen</span>
+          <div class="seg-pills" id="segmenPills" role="group" aria-label="Pilih target segmen">
+            <button type="button" data-segmen="umum" class="on">Umum</button>
+            <button type="button" data-segmen="mahasiswa">Mahasiswa</button>
+            <button type="button" data-segmen="kantoran">Kantoran &amp; Industri</button>
+          </div>
+        </div>
+      </div>
+
+      <details class="tuner">
+        <summary>Atur Bobot Skor &amp; Ambang Klasifikasi</summary>
+        <div class="tuner-body">
+          <div class="sliders" id="weightSliders"></div>
+          <div class="thr-row">
+            <label>Ambang Potensial (&ge;): <input type="number" id="thrHijau" value="65" min="10" max="95"></label>
+            <label>Ambang Sedang (&ge;): <input type="number" id="thrKuning" value="40" min="5" max="90"></label>
+          </div>
+        </div>
+      </details>
+    </header>
+
+    <main>
+      <div id="statusBanner"></div>
+
+      <!-- 1. DESKRIPTIF -->
+      <section id="deskriptif" class="view on">
+        <div class="sec-head">
+          <span class="eyebrow">Analisis Deskriptif</span>
+          <h1>Peta Kelayakan Lokasi F&amp;B di 16 Kecamatan Semarang</h1>
+        </div>
+        <p class="concl" id="descConcl"></p>
+        <div class="kpis" id="descKpis"></div>
+
+        <div class="map-grid">
+          <div class="card map-card">
+            <div class="card-hd">
+              <h2>Sebaran Skor Wilayah</h2>
+              <span class="badge-soft" id="activeScenarioBadge">Kafe · Umum</span>
+            </div>
+            <div class="map-box" id="mapBox"></div>
+            <div class="legend" id="mapLegend"></div>
+            <p class="note">Pola garis miring = Sedang, pola titik = Rendah/Jenuh (aksesibel bagi penderita buta warna). Klik poligon atau baris tabel untuk fokus kecamatan.</p>
+          </div>
+          <div class="card detail-card" id="detailPanel"></div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <div class="card-hd">
+            <h2>Peringkat &amp; Indikator 16 Kecamatan</h2>
+            <span class="note" style="margin:0">Klik baris untuk memperbarui panel rincian</span>
+          </div>
+          <div class="scroll">
+            <table id="rankTable">
+              <thead>
+                <tr>
+                  <th>#</th><th>Kecamatan</th><th class="r">Skor</th><th>Kategori</th>
+                  <th class="r">Kompetitor F&amp;B</th><th class="r">Halte/Stasiun</th><th class="r">Penduduk</th><th class="r">UMKM</th><th class="r">Median Sewa/Thn</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. DIAGNOSTIK -->
+      <section id="diagnostik" class="view">
+        <div class="sec-head">
+          <span class="eyebrow">Analisis Diagnostik</span>
+          <h1>Faktor Pembentuk Skor &amp; Stabilitas Peringkat</h1>
+        </div>
+        <p class="concl" id="diagConcl"></p>
+        <div class="grid2">
+          <div class="card">
+            <div class="card-hd">
+              <h2>Dekomposisi Komponen Skor</h2>
+              <span class="badge-soft" id="diagKecBadge">-</span>
+            </div>
+            <div id="decompChart"></div>
+          </div>
+          <div class="card">
+            <h2>Uji Sensitivitas Bobot (200 Iterasi Acak)</h2>
+            <div id="sensChart"></div>
+            <p class="note">Garis menunjukkan rentang peringkat (min–max) dan titik menandai median peringkat saat bobot diacak. Kecamatan terpilih disorot ungu terang.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h2>Matriks Korelasi Antar Variabel (n = 16 Kecamatan)</h2>
+          <div class="scroll" id="corrTable"></div>
+          <p class="note"><b>Catatan:</b> Ukuran sampel adalah <b>n = 16</b> kecamatan. Korelasi mencerminkan keterkaitan statistik antar indikator, bukan hubungan sebab-akibat.</p>
+        </div>
+      </section>
+
+      <!-- 3. PREDIKTIF -->
+      <section id="prediktif" class="view">
+        <div class="sec-head">
+          <span class="eyebrow">Analisis Prediktif</span>
+          <h1>Proyeksi Pertumbuhan Penduduk &amp; Kepadatan (2026–2028)</h1>
+        </div>
+        <p class="concl" id="predConcl"></p>
+        <div id="predContent"></div>
+      </section>
+
+      <!-- 4. PRESKRIPTIF -->
+      <section id="preskriptif" class="view">
+        <div class="sec-head">
+          <span class="eyebrow">Analisis Preskriptif</span>
+          <h1>Kalkulator Kelayakan Budget &amp; Estimasi Payback Period</h1>
+        </div>
+        <p class="concl" id="prescConcl"></p>
+        <div id="sewaBanner"></div>
+        <div class="card">
+          <h2>Parameter Modal &amp; Operasional Usaha</h2>
+          <div class="sliders biz-grid" id="bizParams"></div>
+          <p class="note">Sesuaikan nilai investasi awal, harga porsi, margin, dan biaya operasional sesuai rencana bisnis Anda.</p>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h2>Rekomendasi Kecamatan &amp; Estimasi Balik Modal</h2>
+          <div class="scroll" id="prescResults"></div>
+        </div>
+      </section>
+
+      <!-- 5. DATA & METODE -->
+      <section id="metode" class="view">
+        <div class="sec-head">
+          <span class="eyebrow">Dokumentasi Metodologi</span>
+          <h1>Sumber Data, Formula Skor, dan Keterbatasan</h1>
+        </div>
+        <p class="concl">Dashboard ini memadukan data geospasial batas administrasi, POI OpenStreetMap, statistik kependudukan dan UMKM tingkat kecamatan, serta survei harga sewa ruko/kios.</p>
+        <div class="grid2">
+          <div class="card">
+            <h2>Sumber Data Terintegrasi</h2>
+            <ul class="clean-list">
+              <li><b>Batas 16 Kecamatan:</b> GADM v4.1 Level 3 (poligon vektor disederhanakan menjadi SVG dan diselaraskan dengan penamaan BPS).</li>
+              <li><b>POI Kompetitor, Aksesibilitas, Kampus, Kantor, &amp; Proksi Daya Beli:</b> OpenStreetMap melalui Overpass API (3.341 elemen).</li>
+              <li><b>Penduduk, Luas Wilayah, &amp; Kepadatan:</b> BPS Kota Semarang periode 2021–2025 (<code>data/manual/bps_kecamatan.csv</code>).</li>
+              <li><b>Jumlah UMKM:</b> Dinas Koperasi &amp; UKM / Portal Open Data Kota Semarang tahun 2025 (<code>data/manual/umkm_kecamatan.csv</code>).</li>
+              <li><b>Sewa Ruko / Kios:</b> Listing properti komersial per kecamatan (<code>data/manual/sewa_ruko.csv</code>, dihitung nilai median tahunan).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Metode Skor &amp; Rumus Payback</h2>
+            <p><b>Skor Kelayakan (0–100):</b> Normalisasi min-max antar 16 kecamatan pada kepadatan penduduk, rasio penduduk terhadap kompetitor sejenis, aksesibilitas transportasi/arteri, dan daya beli proksi, lalu dikalikan bobot jenis usaha &amp; target segmen.</p>
+            <div class="formula-box">
+              <code>Modal Awal = Sewa Tahun 1 + Renovasi &amp; Alat</code><br>
+              <code>Pendapatan/bln = Transaksi/hari × Harga Rata × Hari Buka</code><br>
+              <code>Laba Bersih/bln = (Pendapatan × Margin) - Gaji - (Sewa/12) - Biaya Lain</code><br>
+              <code>Payback (bulan) = Modal Awal / Laba Bersih/bln</code>
+            </div>
+            <p class="note">Skenario pesimis (0,75×), dasar (1,00×), dan optimis (1,25×) memvariasikan tingkat tangkapan pasar harian.</p>
+          </div>
+        </div>
+        <div class="card" style="margin-top:18px">
+          <h2>Keterbatasan Analisis</h2>
+          <ul class="clean-list">
+            <li>Skor kelayakan berfungsi sebagai penyaringan awal berbasis wilayah, bukan pengganti survei tapak di lapangan.</li>
+            <li>Kelengkapan titik POI OpenStreetMap dapat berbeda antar kecamatan tergantung kontribusi pemetaan komunitas.</li>
+            <li>Daya beli menggunakan proksi kepadatan fasilitas perbankan dan ritel modern, serta sewa memakai median sampel listing.</li>
+            <li>Agregasi tingkat kecamatan merata-ratakan variasi mikro antar koridor jalan atau pusat keramaian tertentu.</li>
+            <li>Korelasi antar indikator (n = 16) menunjukkan asosiasi statistik, bukan hubungan kausal.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Peta &amp; POI: &copy; OpenStreetMap contributors · Batas wilayah: GADM v4.1 · MSME Location Intelligence Semarang
+    </footer>
+  </div>
+</div>
+
+<div class="tip" id="tip"></div>
+<script src="data/dashboard.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

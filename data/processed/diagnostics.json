@@ -1,0 +1,158 @@
+{
+  "correlations": {
+    "idx_kepadatan": {
+      "idx_kepadatan": 1.0,
+      "idx_akses": 0.008,
+      "idx_daya_beli": 0.14,
+      "idx_kampus": 0.095,
+      "idx_kantor_industri": 0.135,
+      "komp_total_fb": 0.065
+    },
+    "idx_akses": {
+      "idx_kepadatan": 0.008,
+      "idx_akses": 1.0,
+      "idx_daya_beli": 0.392,
+      "idx_kampus": 0.145,
+      "idx_kantor_industri": 0.583,
+      "komp_total_fb": 0.438
+    },
+    "idx_daya_beli": {
+      "idx_kepadatan": 0.14,
+      "idx_akses": 0.392,
+      "idx_daya_beli": 1.0,
+      "idx_kampus": 0.357,
+      "idx_kantor_industri": 0.798,
+      "komp_total_fb": 0.58
+    },
+    "idx_kampus": {
+      "idx_kepadatan": 0.095,
+      "idx_akses": 0.145,
+      "idx_daya_beli": 0.357,
+      "idx_kampus": 1.0,
+      "idx_kantor_industri": 0.244,
+      "komp_total_fb": 0.251
+    },
+    "idx_kantor_industri": {
+      "idx_kepadatan": 0.135,
+      "idx_akses": 0.583,
+      "idx_daya_beli": 0.798,
+      "idx_kampus": 0.244,
+      "idx_kantor_industri": 1.0,
+      "komp_total_fb": 0.57
+    },
+    "komp_total_fb": {
+      "idx_kepadatan": 0.065,
+      "idx_akses": 0.438,
+      "idx_daya_beli": 0.58,
+      "idx_kampus": 0.251,
+      "idx_kantor_industri": 0.57,
+      "komp_total_fb": 1.0
+    }
+  },
+  "corr_vars": [
+    "idx_kepadatan",
+    "idx_akses",
+    "idx_daya_beli",
+    "idx_kampus",
+    "idx_kantor_industri",
+    "komp_total_fb"
+  ],
+  "sensitivity": [
+    {
+      "kecamatan": "Banyumanik",
+      "rank_median": 5,
+      "rank_min": 3,
+      "rank_max": 11
+    },
+    {
+      "kecamatan": "Candisari",
+      "rank_median": 9,
+      "rank_min": 6,
+      "rank_max": 15
+    },
+    {
+      "kecamatan": "Gajahmungkur",
+      "rank_median": 13,
+      "rank_min": 10,
+      "rank_max": 16
+    },
+    {
+      "kecamatan": "Gayamsari",
+      "rank_median": 6,
+      "rank_min": 2,
+      "rank_max": 8
+    },
+    {
+      "kecamatan": "Genuk",
+      "rank_median": 11,
+      "rank_min": 2,
+      "rank_max": 16
+    },
+    {
+      "kecamatan": "Gunungpati",
+      "rank_median": 12,
+      "rank_min": 4,
+      "rank_max": 16
+    },
+    {
+      "kecamatan": "Mijen",
+      "rank_median": 15,
+      "rank_min": 8,
+      "rank_max": 16
+    },
+    {
+      "kecamatan": "Ngaliyan",
+      "rank_median": 11,
+      "rank_min": 7,
+      "rank_max": 13
+    },
+    {
+      "kecamatan": "Pedurungan",
+      "rank_median": 1,
+      "rank_min": 1,
+      "rank_max": 6
+    },
+    {
+      "kecamatan": "Semarang Barat",
+      "rank_median": 4,
+      "rank_min": 1,
+      "rank_max": 9
+    },
+    {
+      "kecamatan": "Semarang Selatan",
+      "rank_median": 2,
+      "rank_min": 1,
+      "rank_max": 6
+    },
+    {
+      "kecamatan": "Semarang Tengah",
+      "rank_median": 2,
+      "rank_min": 1,
+      "rank_max": 7
+    },
+    {
+      "kecamatan": "Semarang Timur",
+      "rank_median": 7,
+      "rank_min": 3,
+      "rank_max": 13
+    },
+    {
+      "kecamatan": "Semarang Utara",
+      "rank_median": 8,
+      "rank_min": 6,
+      "rank_max": 13
+    },
+    {
+      "kecamatan": "Tembalang",
+      "rank_median": 13,
+      "rank_min": 6,
+      "rank_max": 16
+    },
+    {
+      "kecamatan": "Tugu",
+      "rank_median": 16,
+      "rank_min": 11,
+      "rank_max": 16
+    }
+  ]
+}

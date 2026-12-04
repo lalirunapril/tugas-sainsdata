@@ -1,0 +1,5087 @@
+{
+  "meta": {
+    "judul": "LokaRadar Jateng — MSME Location Intelligence",
+    "periode": "Jan 2025 – Des 2026 (24 Bulan)",
+    "jumlah_lokasi": 18,
+    "sektor": [
+      {
+        "id": "semua",
+        "nama": "Semua Sektor"
+      },
+      {
+        "id": "coffee",
+        "nama": "Coffee Shop / F&B"
+      },
+      {
+        "id": "laundry",
+        "nama": "Laundry"
+      },
+      {
+        "id": "retail",
+        "nama": "Retail / Minimarket"
+      }
+    ],
+    "bulan": [
+      "Jan 2025",
+      "Feb 2025",
+      "Mar 2025",
+      "Apr 2025",
+      "Mei 2025",
+      "Jun 2025",
+      "Jul 2025",
+      "Agu 2025",
+      "Sep 2025",
+      "Okt 2025",
+      "Nov 2025",
+      "Des 2025",
+      "Jan 2026",
+      "Feb 2026",
+      "Mar 2026",
+      "Apr 2026",
+      "Mei 2026",
+      "Jun 2026",
+      "Jul 2026",
+      "Agu 2026",
+      "Sep 2026",
+      "Okt 2026",
+      "Nov 2026",
+      "Des 2026"
+    ]
+  },
+  "peta": {
+    "viewBox": "0 0 920 540",
+    "jateng_outline": "M 110.9,135.5 L 189.6,153.1 L 276.3,158.1 L 336.6,155.6 L 433.8,170.7 L 512.5,178.2 L 541.4,175.7 L 586.0,130.5 L 599.1,60.1 L 651.6,45.1 L 696.2,75.2 L 722.5,115.4 L 801.3,110.4 L 853.8,130.5 L 845.9,210.9 L 827.5,251.1 L 748.8,266.2 L 730.4,306.4 L 735.6,379.3 L 709.4,472.3 L 635.9,494.9 L 614.9,457.2 L 609.6,399.4 L 572.9,381.8 L 557.1,346.6 L 530.9,326.5 L 499.4,349.1 L 452.1,379.3 L 415.4,417.0 L 355.0,404.4 L 268.4,381.8 L 205.4,364.2 L 145.0,376.8 L 100.4,361.7 L 68.9,321.5 L 58.4,261.2 L 100.4,203.4 L 105.6,160.7 Z",
+    "diy_boundary": "M 420.6,414.5 L 452.1,379.3 L 499.4,349.1 L 530.9,326.5 L 557.1,346.6 L 572.9,381.8 L 609.6,399.4 L 614.9,457.2 L 630.6,487.3 L 551.9,479.8 L 478.4,449.6 L 420.6,414.5 Z",
+    "diy_label_pos": [
+      517.8,
+      412.0
+    ],
+    "zona_wilayah": [
+      {
+        "id": "pantura-barat",
+        "nama": "Pantura Barat (Brebes–Tegal–Pemalang)",
+        "path": "M 110.9,135.5 L 294.6,158.1 L 284.1,241.1 L 163.4,251.1 L 100.4,203.4 L 105.6,160.7 Z",
+        "labelPos": [
+          197.5,
+          203.4
+        ]
+      },
+      {
+        "id": "banyumas-raya",
+        "nama": "Banyumas Raya (Cilacap–Banyumas–Purbalingga–Banjarnegara)",
+        "path": "M 100.4,203.4 L 163.4,251.1 L 284.1,241.1 L 362.9,261.2 L 336.6,346.6 L 268.4,381.8 L 145.0,376.8 L 68.9,321.5 L 58.4,261.2 Z",
+        "labelPos": [
+          210.6,
+          313.9
+        ]
+      },
+      {
+        "id": "pekalongan-kendal",
+        "nama": "Pekalongan–Batang–Kendal",
+        "path": "M 294.6,158.1 L 488.9,175.7 L 483.6,253.6 L 362.9,261.2 L 284.1,241.1 Z",
+        "labelPos": [
+          389.1,
+          210.9
+        ]
+      },
+      {
+        "id": "kedu-bagelen",
+        "nama": "Kedu & Bagelen (Magelang–Kebumen–Purworejo–Wonosobo)",
+        "path": "M 284.1,241.1 L 362.9,261.2 L 483.6,253.6 L 530.9,326.5 L 499.4,349.1 L 452.1,379.3 L 415.4,417.0 L 268.4,381.8 L 336.6,346.6 Z",
+        "labelPos": [
+          404.9,
+          326.5
+        ]
+      },
+      {
+        "id": "semarang-raya",
+        "nama": "Semarang Raya & Grobogan",
+        "path": "M 488.9,175.7 L 586.0,130.5 L 625.4,185.8 L 735.6,210.9 L 730.4,271.2 L 588.6,281.3 L 530.9,326.5 L 483.6,253.6 Z",
+        "labelPos": [
+          609.6,
+          226.0
+        ]
+      },
+      {
+        "id": "muria-raya",
+        "nama": "Muria Raya (Jepara–Kudus–Pati–Rembang–Blora)",
+        "path": "M 586.0,130.5 L 599.1,60.1 L 651.6,45.1 L 722.5,115.4 L 853.8,130.5 L 845.9,210.9 L 827.5,251.1 L 730.4,271.2 L 735.6,210.9 L 625.4,185.8 Z",
+        "labelPos": [
+          725.1,
+          155.6
+        ]
+      },
+      {
+        "id": "solo-raya",
+        "nama": "Solo Raya (Solo–Sukoharjo–Klaten–Sragen–Wonogiri)",
+        "path": "M 530.9,326.5 L 588.6,281.3 L 730.4,271.2 L 730.4,306.4 L 735.6,379.3 L 709.4,472.3 L 635.9,494.9 L 614.9,457.2 L 609.6,399.4 L 572.9,381.8 L 557.1,346.6 Z",
+        "labelPos": [
+          654.3,
+          366.7
+        ]
+      }
+    ]
+  },
+  "lokasi": [
+    {
+      "id": "jebres-solo",
+      "nama": "Jebres (Koridor UNS)",
+      "kota": "Kota Surakarta",
+      "zona": "solo-raya",
+      "koordinat": [
+        656.0,
+        318.0
+      ],
+      "anchor": "Dekat Kampus UNS & RSUD Dr. Moewardi",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 9850,
+      "umk_juta": 2.42,
+      "pengeluaran_per_kapita_rb": 1860,
+      "daya_beli_index": 82,
+      "aksesibilitas": 93,
+      "sewa_ruko_jt": 52,
+      "sewa_min_jt": 36,
+      "sewa_max_jt": 74,
+      "kompetitor": {
+        "coffee": 21,
+        "laundry": 19,
+        "retail": 15
+      },
+      "skor_sektor": {
+        "coffee": 84,
+        "laundry": 88,
+        "retail": 81
+      },
+      "daya_beli_growth": 16.8,
+      "kompetitor_growth": 11.5,
+      "sewa_kenaikan_6b": 5.4,
+      "kejenuhan_saat_ini": 54,
+      "kejenuhan_6b": 59,
+      "catatan": "Arus mahasiswa UNS sangat stabil, biaya sewa masih jauh lebih rasional dibanding koridor Slamet Riyadi.",
+      "skor_peluang": 84,
+      "kompetitor_total": 55,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 70.1,
+          "kompetitor_total": 49,
+          "trafik": 100.8,
+          "sewa_jt": 46.5,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 71.0,
+          "kompetitor_total": 50,
+          "trafik": 104.6,
+          "sewa_jt": 46.7,
+          "pertumbuhan_daya_beli_pct": 1.3,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 72.0,
+          "kompetitor_total": 50,
+          "trafik": 122.8,
+          "sewa_jt": 47.0,
+          "pertumbuhan_daya_beli_pct": 2.7,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 72.6,
+          "kompetitor_total": 50,
+          "trafik": 125.9,
+          "sewa_jt": 47.2,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 72.5,
+          "kompetitor_total": 50,
+          "trafik": 108.7,
+          "sewa_jt": 47.4,
+          "pertumbuhan_daya_beli_pct": 3.4,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 72.7,
+          "kompetitor_total": 51,
+          "trafik": 105.9,
+          "sewa_jt": 47.7,
+          "pertumbuhan_daya_beli_pct": 3.7,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 73.1,
+          "kompetitor_total": 51,
+          "trafik": 102.8,
+          "sewa_jt": 47.9,
+          "pertumbuhan_daya_beli_pct": 4.3,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 73.9,
+          "kompetitor_total": 51,
+          "trafik": 136.9,
+          "sewa_jt": 48.2,
+          "pertumbuhan_daya_beli_pct": 5.4,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 74.4,
+          "kompetitor_total": 51,
+          "trafik": 133.7,
+          "sewa_jt": 48.4,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 74.8,
+          "kompetitor_total": 52,
+          "trafik": 110.8,
+          "sewa_jt": 48.6,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 75.6,
+          "kompetitor_total": 52,
+          "trafik": 113.6,
+          "sewa_jt": 48.9,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 76.7,
+          "kompetitor_total": 52,
+          "trafik": 128.9,
+          "sewa_jt": 49.1,
+          "pertumbuhan_daya_beli_pct": 9.4,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 76.7,
+          "kompetitor_total": 52,
+          "trafik": 101.9,
+          "sewa_jt": 49.4,
+          "pertumbuhan_daya_beli_pct": 9.4,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 77.2,
+          "kompetitor_total": 53,
+          "trafik": 104.8,
+          "sewa_jt": 49.6,
+          "pertumbuhan_daya_beli_pct": 10.1,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 77.9,
+          "kompetitor_total": 53,
+          "trafik": 122.1,
+          "sewa_jt": 49.8,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 78.2,
+          "kompetitor_total": 53,
+          "trafik": 124.6,
+          "sewa_jt": 50.1,
+          "pertumbuhan_daya_beli_pct": 11.6,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 78.1,
+          "kompetitor_total": 53,
+          "trafik": 107.2,
+          "sewa_jt": 50.3,
+          "pertumbuhan_daya_beli_pct": 11.4,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 78.5,
+          "kompetitor_total": 54,
+          "trafik": 104.9,
+          "sewa_jt": 50.6,
+          "pertumbuhan_daya_beli_pct": 12.0,
+          "pertumbuhan_kompetitor_pct": 10.2
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 79.2,
+          "kompetitor_total": 54,
+          "trafik": 102.8,
+          "sewa_jt": 50.8,
+          "pertumbuhan_daya_beli_pct": 13.0,
+          "pertumbuhan_kompetitor_pct": 10.2
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 80.4,
+          "kompetitor_total": 54,
+          "trafik": 137.7,
+          "sewa_jt": 51.0,
+          "pertumbuhan_daya_beli_pct": 14.7,
+          "pertumbuhan_kompetitor_pct": 10.2
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 81.2,
+          "kompetitor_total": 54,
+          "trafik": 135.1,
+          "sewa_jt": 51.3,
+          "pertumbuhan_daya_beli_pct": 15.8,
+          "pertumbuhan_kompetitor_pct": 10.2
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 81.5,
+          "kompetitor_total": 55,
+          "trafik": 112.2,
+          "sewa_jt": 51.5,
+          "pertumbuhan_daya_beli_pct": 16.3,
+          "pertumbuhan_kompetitor_pct": 12.2
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 82.1,
+          "kompetitor_total": 55,
+          "trafik": 114.5,
+          "sewa_jt": 51.8,
+          "pertumbuhan_daya_beli_pct": 17.1,
+          "pertumbuhan_kompetitor_pct": 12.2
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 82.8,
+          "kompetitor_total": 55,
+          "trafik": 128.8,
+          "sewa_jt": 52.0,
+          "pertumbuhan_daya_beli_pct": 18.1,
+          "pertumbuhan_kompetitor_pct": 12.2
+        }
+      ]
+    },
+    {
+      "id": "purwokerto-utara",
+      "nama": "Purwokerto Utara (Grendeng)",
+      "kota": "Kab. Banyumas",
+      "zona": "banyumas-raya",
+      "koordinat": [
+        229.0,
+        282.0
+      ],
+      "anchor": "Dekat Kampus Unsoed & GOR Satria",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 6420,
+      "umk_juta": 2.34,
+      "pengeluaran_per_kapita_rb": 1620,
+      "daya_beli_index": 79,
+      "aksesibilitas": 89,
+      "sewa_ruko_jt": 42,
+      "sewa_min_jt": 28,
+      "sewa_max_jt": 62,
+      "kompetitor": {
+        "coffee": 18,
+        "laundry": 16,
+        "retail": 12
+      },
+      "skor_sektor": {
+        "coffee": 87,
+        "laundry": 91,
+        "retail": 83
+      },
+      "daya_beli_growth": 18.4,
+      "kompetitor_growth": 10.2,
+      "sewa_kenaikan_6b": 4.8,
+      "kejenuhan_saat_ini": 46,
+      "kejenuhan_6b": 51,
+      "catatan": "Pertumbuhan konsumsi mahasiswa tercepat di Jateng barat dengan harga sewa ruko sangat kompetitif.",
+      "skor_peluang": 87,
+      "kompetitor_total": 46,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 66.9,
+          "kompetitor_total": 42,
+          "trafik": 89.5,
+          "sewa_jt": 38.0,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 67.7,
+          "kompetitor_total": 42,
+          "trafik": 92.7,
+          "sewa_jt": 38.2,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 68.5,
+          "kompetitor_total": 42,
+          "trafik": 108.4,
+          "sewa_jt": 38.3,
+          "pertumbuhan_daya_beli_pct": 2.4,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 68.9,
+          "kompetitor_total": 42,
+          "trafik": 110.7,
+          "sewa_jt": 38.5,
+          "pertumbuhan_daya_beli_pct": 3.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 68.9,
+          "kompetitor_total": 42,
+          "trafik": 95.2,
+          "sewa_jt": 38.7,
+          "pertumbuhan_daya_beli_pct": 3.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 69.1,
+          "kompetitor_total": 43,
+          "trafik": 92.7,
+          "sewa_jt": 38.9,
+          "pertumbuhan_daya_beli_pct": 3.3,
+          "pertumbuhan_kompetitor_pct": 2.4
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 69.6,
+          "kompetitor_total": 43,
+          "trafik": 90.3,
+          "sewa_jt": 39.0,
+          "pertumbuhan_daya_beli_pct": 4.0,
+          "pertumbuhan_kompetitor_pct": 2.4
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 70.6,
+          "kompetitor_total": 43,
+          "trafik": 120.7,
+          "sewa_jt": 39.2,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 2.4
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 71.3,
+          "kompetitor_total": 43,
+          "trafik": 118.2,
+          "sewa_jt": 39.4,
+          "pertumbuhan_daya_beli_pct": 6.6,
+          "pertumbuhan_kompetitor_pct": 2.4
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 71.8,
+          "kompetitor_total": 43,
+          "trafik": 98.3,
+          "sewa_jt": 39.6,
+          "pertumbuhan_daya_beli_pct": 7.3,
+          "pertumbuhan_kompetitor_pct": 2.4
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 72.6,
+          "kompetitor_total": 44,
+          "trafik": 100.8,
+          "sewa_jt": 39.7,
+          "pertumbuhan_daya_beli_pct": 8.5,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 73.5,
+          "kompetitor_total": 44,
+          "trafik": 114.0,
+          "sewa_jt": 39.9,
+          "pertumbuhan_daya_beli_pct": 9.9,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 73.4,
+          "kompetitor_total": 44,
+          "trafik": 89.8,
+          "sewa_jt": 40.1,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 73.8,
+          "kompetitor_total": 44,
+          "trafik": 92.0,
+          "sewa_jt": 40.3,
+          "pertumbuhan_daya_beli_pct": 10.3,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 74.4,
+          "kompetitor_total": 44,
+          "trafik": 107.0,
+          "sewa_jt": 40.4,
+          "pertumbuhan_daya_beli_pct": 11.2,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 74.8,
+          "kompetitor_total": 45,
+          "trafik": 109.2,
+          "sewa_jt": 40.6,
+          "pertumbuhan_daya_beli_pct": 11.8,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 74.9,
+          "kompetitor_total": 45,
+          "trafik": 94.2,
+          "sewa_jt": 40.8,
+          "pertumbuhan_daya_beli_pct": 12.0,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 75.5,
+          "kompetitor_total": 45,
+          "trafik": 92.6,
+          "sewa_jt": 41.0,
+          "pertumbuhan_daya_beli_pct": 12.9,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 76.4,
+          "kompetitor_total": 45,
+          "trafik": 91.1,
+          "sewa_jt": 41.1,
+          "pertumbuhan_daya_beli_pct": 14.2,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 77.6,
+          "kompetitor_total": 45,
+          "trafik": 122.1,
+          "sewa_jt": 41.3,
+          "pertumbuhan_daya_beli_pct": 16.0,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 78.3,
+          "kompetitor_total": 45,
+          "trafik": 119.7,
+          "sewa_jt": 41.5,
+          "pertumbuhan_daya_beli_pct": 17.0,
+          "pertumbuhan_kompetitor_pct": 7.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 78.5,
+          "kompetitor_total": 46,
+          "trafik": 99.2,
+          "sewa_jt": 41.7,
+          "pertumbuhan_daya_beli_pct": 17.3,
+          "pertumbuhan_kompetitor_pct": 9.5
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 79.0,
+          "kompetitor_total": 46,
+          "trafik": 100.7,
+          "sewa_jt": 41.8,
+          "pertumbuhan_daya_beli_pct": 18.1,
+          "pertumbuhan_kompetitor_pct": 9.5
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 79.6,
+          "kompetitor_total": 46,
+          "trafik": 113.0,
+          "sewa_jt": 42.0,
+          "pertumbuhan_daya_beli_pct": 19.0,
+          "pertumbuhan_kompetitor_pct": 9.5
+        }
+      ]
+    },
+    {
+      "id": "sidorejo-salatiga",
+      "nama": "Sidorejo (Koridor UKSW)",
+      "kota": "Kota Salatiga",
+      "zona": "semarang-raya",
+      "koordinat": [
+        552.0,
+        274.0
+      ],
+      "anchor": "Dekat Kampus UKSW & Jalan Diponegoro",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 5890,
+      "umk_juta": 2.53,
+      "pengeluaran_per_kapita_rb": 1910,
+      "daya_beli_index": 85,
+      "aksesibilitas": 88,
+      "sewa_ruko_jt": 48,
+      "sewa_min_jt": 34,
+      "sewa_max_jt": 68,
+      "kompetitor": {
+        "coffee": 17,
+        "laundry": 14,
+        "retail": 11
+      },
+      "skor_sektor": {
+        "coffee": 89,
+        "laundry": 86,
+        "retail": 82
+      },
+      "daya_beli_growth": 17.2,
+      "kompetitor_growth": 9.8,
+      "sewa_kenaikan_6b": 5.1,
+      "kejenuhan_saat_ini": 44,
+      "kejenuhan_6b": 49,
+      "catatan": "Iklim sejuk & demografi mahasiswa multi-daerah mendorong retensi pelanggan tinggi untuk coffee shop & laundry.",
+      "skor_peluang": 86,
+      "kompetitor_total": 42,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 72.9,
+          "kompetitor_total": 38,
+          "trafik": 87.7,
+          "sewa_jt": 43.2,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 73.5,
+          "kompetitor_total": 38,
+          "trafik": 90.4,
+          "sewa_jt": 43.4,
+          "pertumbuhan_daya_beli_pct": 0.8,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 74.2,
+          "kompetitor_total": 39,
+          "trafik": 105.3,
+          "sewa_jt": 43.6,
+          "pertumbuhan_daya_beli_pct": 1.8,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 74.5,
+          "kompetitor_total": 39,
+          "trafik": 107.3,
+          "sewa_jt": 43.8,
+          "pertumbuhan_daya_beli_pct": 2.2,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 74.5,
+          "kompetitor_total": 39,
+          "trafik": 92.3,
+          "sewa_jt": 44.0,
+          "pertumbuhan_daya_beli_pct": 2.2,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 74.8,
+          "kompetitor_total": 39,
+          "trafik": 90.1,
+          "sewa_jt": 44.2,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 75.5,
+          "kompetitor_total": 39,
+          "trafik": 88.2,
+          "sewa_jt": 44.4,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 76.7,
+          "kompetitor_total": 39,
+          "trafik": 118.2,
+          "sewa_jt": 44.6,
+          "pertumbuhan_daya_beli_pct": 5.2,
+          "pertumbuhan_kompetitor_pct": 2.6
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 77.4,
+          "kompetitor_total": 40,
+          "trafik": 116.1,
+          "sewa_jt": 44.8,
+          "pertumbuhan_daya_beli_pct": 6.2,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 77.9,
+          "kompetitor_total": 40,
+          "trafik": 96.6,
+          "sewa_jt": 45.1,
+          "pertumbuhan_daya_beli_pct": 6.9,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 78.6,
+          "kompetitor_total": 40,
+          "trafik": 98.6,
+          "sewa_jt": 45.3,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 79.4,
+          "kompetitor_total": 40,
+          "trafik": 111.1,
+          "sewa_jt": 45.5,
+          "pertumbuhan_daya_beli_pct": 8.9,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 79.1,
+          "kompetitor_total": 40,
+          "trafik": 87.0,
+          "sewa_jt": 45.7,
+          "pertumbuhan_daya_beli_pct": 8.5,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 79.4,
+          "kompetitor_total": 40,
+          "trafik": 89.0,
+          "sewa_jt": 45.9,
+          "pertumbuhan_daya_beli_pct": 8.9,
+          "pertumbuhan_kompetitor_pct": 5.3
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 80.1,
+          "kompetitor_total": 41,
+          "trafik": 103.8,
+          "sewa_jt": 46.1,
+          "pertumbuhan_daya_beli_pct": 9.9,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 80.7,
+          "kompetitor_total": 41,
+          "trafik": 106.4,
+          "sewa_jt": 46.3,
+          "pertumbuhan_daya_beli_pct": 10.7,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 80.9,
+          "kompetitor_total": 41,
+          "trafik": 92.2,
+          "sewa_jt": 46.5,
+          "pertumbuhan_daya_beli_pct": 11.0,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 81.7,
+          "kompetitor_total": 41,
+          "trafik": 91.0,
+          "sewa_jt": 46.7,
+          "pertumbuhan_daya_beli_pct": 12.1,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 82.6,
+          "kompetitor_total": 41,
+          "trafik": 89.6,
+          "sewa_jt": 46.9,
+          "pertumbuhan_daya_beli_pct": 13.3,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 83.8,
+          "kompetitor_total": 41,
+          "trafik": 119.7,
+          "sewa_jt": 47.2,
+          "pertumbuhan_daya_beli_pct": 15.0,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 84.3,
+          "kompetitor_total": 42,
+          "trafik": 116.9,
+          "sewa_jt": 47.4,
+          "pertumbuhan_daya_beli_pct": 15.6,
+          "pertumbuhan_kompetitor_pct": 10.5
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 84.4,
+          "kompetitor_total": 42,
+          "trafik": 96.5,
+          "sewa_jt": 47.6,
+          "pertumbuhan_daya_beli_pct": 15.8,
+          "pertumbuhan_kompetitor_pct": 10.5
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 84.7,
+          "kompetitor_total": 42,
+          "trafik": 97.6,
+          "sewa_jt": 47.8,
+          "pertumbuhan_daya_beli_pct": 16.2,
+          "pertumbuhan_kompetitor_pct": 10.5
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 85.3,
+          "kompetitor_total": 42,
+          "trafik": 109.6,
+          "sewa_jt": 48.0,
+          "pertumbuhan_daya_beli_pct": 17.0,
+          "pertumbuhan_kompetitor_pct": 10.5
+        }
+      ]
+    },
+    {
+      "id": "jati-kudus",
+      "nama": "Jati (Simpang Tujuh)",
+      "kota": "Kab. Kudus",
+      "zona": "muria-raya",
+      "koordinat": [
+        641.0,
+        143.0
+      ],
+      "anchor": "Pusat Niaga & Kawasan Industri Rokok Kudus",
+      "tipe_area": "Industri",
+      "kepadatan_penduduk": 5240,
+      "umk_juta": 2.68,
+      "pengeluaran_per_kapita_rb": 1880,
+      "daya_beli_index": 86,
+      "aksesibilitas": 84,
+      "sewa_ruko_jt": 46,
+      "sewa_min_jt": 32,
+      "sewa_max_jt": 66,
+      "kompetitor": {
+        "coffee": 12,
+        "laundry": 15,
+        "retail": 16
+      },
+      "skor_sektor": {
+        "coffee": 85,
+        "laundry": 82,
+        "retail": 80
+      },
+      "daya_beli_growth": 15.9,
+      "kompetitor_growth": 8.4,
+      "sewa_kenaikan_6b": 4.2,
+      "kejenuhan_saat_ini": 41,
+      "kejenuhan_6b": 45,
+      "catatan": "UMK tertinggi di Pantura Timur; jumlah gerai coffee shop modern masih relatif jarang dibanding daya beli.",
+      "skor_peluang": 83,
+      "kompetitor_total": 43,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 74.5,
+          "kompetitor_total": 40,
+          "trafik": 82.8,
+          "sewa_jt": 42.1,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 74.9,
+          "kompetitor_total": 40,
+          "trafik": 84.9,
+          "sewa_jt": 42.3,
+          "pertumbuhan_daya_beli_pct": 0.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 75.5,
+          "kompetitor_total": 40,
+          "trafik": 98.7,
+          "sewa_jt": 42.4,
+          "pertumbuhan_daya_beli_pct": 1.3,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 75.9,
+          "kompetitor_total": 40,
+          "trafik": 100.6,
+          "sewa_jt": 42.6,
+          "pertumbuhan_daya_beli_pct": 1.9,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 75.9,
+          "kompetitor_total": 40,
+          "trafik": 86.7,
+          "sewa_jt": 42.8,
+          "pertumbuhan_daya_beli_pct": 1.9,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 76.4,
+          "kompetitor_total": 40,
+          "trafik": 85.1,
+          "sewa_jt": 43.0,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 77.2,
+          "kompetitor_total": 41,
+          "trafik": 89.0,
+          "sewa_jt": 43.1,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 78.4,
+          "kompetitor_total": 41,
+          "trafik": 105.9,
+          "sewa_jt": 43.3,
+          "pertumbuhan_daya_beli_pct": 5.2,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 79.1,
+          "kompetitor_total": 41,
+          "trafik": 103.9,
+          "sewa_jt": 43.5,
+          "pertumbuhan_daya_beli_pct": 6.2,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 79.4,
+          "kompetitor_total": 41,
+          "trafik": 91.4,
+          "sewa_jt": 43.6,
+          "pertumbuhan_daya_beli_pct": 6.6,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 79.9,
+          "kompetitor_total": 41,
+          "trafik": 92.9,
+          "sewa_jt": 43.8,
+          "pertumbuhan_daya_beli_pct": 7.2,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 80.5,
+          "kompetitor_total": 41,
+          "trafik": 104.3,
+          "sewa_jt": 44.0,
+          "pertumbuhan_daya_beli_pct": 8.1,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 80.1,
+          "kompetitor_total": 41,
+          "trafik": 81.4,
+          "sewa_jt": 44.1,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 2.5
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 80.5,
+          "kompetitor_total": 42,
+          "trafik": 83.4,
+          "sewa_jt": 44.3,
+          "pertumbuhan_daya_beli_pct": 8.1,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 81.3,
+          "kompetitor_total": 42,
+          "trafik": 97.7,
+          "sewa_jt": 44.5,
+          "pertumbuhan_daya_beli_pct": 9.1,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 82.0,
+          "kompetitor_total": 42,
+          "trafik": 100.5,
+          "sewa_jt": 44.6,
+          "pertumbuhan_daya_beli_pct": 10.1,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 82.4,
+          "kompetitor_total": 42,
+          "trafik": 87.5,
+          "sewa_jt": 44.8,
+          "pertumbuhan_daya_beli_pct": 10.6,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 83.1,
+          "kompetitor_total": 42,
+          "trafik": 86.5,
+          "sewa_jt": 45.0,
+          "pertumbuhan_daya_beli_pct": 11.5,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 83.9,
+          "kompetitor_total": 42,
+          "trafik": 90.4,
+          "sewa_jt": 45.2,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 85.0,
+          "kompetitor_total": 42,
+          "trafik": 106.7,
+          "sewa_jt": 45.3,
+          "pertumbuhan_daya_beli_pct": 14.1,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 85.3,
+          "kompetitor_total": 43,
+          "trafik": 103.8,
+          "sewa_jt": 45.5,
+          "pertumbuhan_daya_beli_pct": 14.5,
+          "pertumbuhan_kompetitor_pct": 7.5
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 85.2,
+          "kompetitor_total": 43,
+          "trafik": 90.4,
+          "sewa_jt": 45.7,
+          "pertumbuhan_daya_beli_pct": 14.4,
+          "pertumbuhan_kompetitor_pct": 7.5
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 85.5,
+          "kompetitor_total": 43,
+          "trafik": 91.4,
+          "sewa_jt": 45.8,
+          "pertumbuhan_daya_beli_pct": 14.8,
+          "pertumbuhan_kompetitor_pct": 7.5
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 86.2,
+          "kompetitor_total": 43,
+          "trafik": 102.9,
+          "sewa_jt": 46.0,
+          "pertumbuhan_daya_beli_pct": 15.7,
+          "pertumbuhan_kompetitor_pct": 7.5
+        }
+      ]
+    },
+    {
+      "id": "pedurungan-semarang",
+      "nama": "Pedurungan (Jl. Majapahit)",
+      "kota": "Kota Semarang",
+      "zona": "semarang-raya",
+      "koordinat": [
+        558.0,
+        186.0
+      ],
+      "anchor": "Koridor Komuter Timur & Kampus USM",
+      "tipe_area": "Perumahan",
+      "kepadatan_penduduk": 10650,
+      "umk_juta": 3.45,
+      "pengeluaran_per_kapita_rb": 2140,
+      "daya_beli_index": 88,
+      "aksesibilitas": 86,
+      "sewa_ruko_jt": 58,
+      "sewa_min_jt": 42,
+      "sewa_max_jt": 82,
+      "kompetitor": {
+        "coffee": 19,
+        "laundry": 22,
+        "retail": 20
+      },
+      "skor_sektor": {
+        "coffee": 79,
+        "laundry": 84,
+        "retail": 82
+      },
+      "daya_beli_growth": 14.5,
+      "kompetitor_growth": 12.0,
+      "sewa_kenaikan_6b": 5.8,
+      "kejenuhan_saat_ini": 53,
+      "kejenuhan_6b": 58,
+      "catatan": "Kepadatan hunian keluarga muda tertinggi di Semarang Timur; sangat cocok untuk laundry express & minimarket.",
+      "skor_peluang": 81,
+      "kompetitor_total": 61,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 77.0,
+          "kompetitor_total": 54,
+          "trafik": 97.6,
+          "sewa_jt": 51.4,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 77.3,
+          "kompetitor_total": 55,
+          "trafik": 100.0,
+          "sewa_jt": 51.7,
+          "pertumbuhan_daya_beli_pct": 0.4,
+          "pertumbuhan_kompetitor_pct": 1.9
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 77.9,
+          "kompetitor_total": 55,
+          "trafik": 116.5,
+          "sewa_jt": 52.0,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 1.9
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 78.3,
+          "kompetitor_total": 55,
+          "trafik": 119.3,
+          "sewa_jt": 52.3,
+          "pertumbuhan_daya_beli_pct": 1.7,
+          "pertumbuhan_kompetitor_pct": 1.9
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 78.5,
+          "kompetitor_total": 56,
+          "trafik": 103.2,
+          "sewa_jt": 52.6,
+          "pertumbuhan_daya_beli_pct": 1.9,
+          "pertumbuhan_kompetitor_pct": 3.7
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 79.1,
+          "kompetitor_total": 56,
+          "trafik": 101.7,
+          "sewa_jt": 52.9,
+          "pertumbuhan_daya_beli_pct": 2.7,
+          "pertumbuhan_kompetitor_pct": 3.7
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 80.0,
+          "kompetitor_total": 56,
+          "trafik": 106.4,
+          "sewa_jt": 53.1,
+          "pertumbuhan_daya_beli_pct": 3.9,
+          "pertumbuhan_kompetitor_pct": 3.7
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 81.2,
+          "kompetitor_total": 56,
+          "trafik": 126.2,
+          "sewa_jt": 53.4,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 3.7
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 81.7,
+          "kompetitor_total": 57,
+          "trafik": 123.5,
+          "sewa_jt": 53.7,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 5.6
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 81.7,
+          "kompetitor_total": 57,
+          "trafik": 108.1,
+          "sewa_jt": 54.0,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 5.6
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 82.0,
+          "kompetitor_total": 57,
+          "trafik": 109.6,
+          "sewa_jt": 54.3,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 5.6
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 82.6,
+          "kompetitor_total": 58,
+          "trafik": 123.0,
+          "sewa_jt": 54.6,
+          "pertumbuhan_daya_beli_pct": 7.3,
+          "pertumbuhan_kompetitor_pct": 7.4
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 82.2,
+          "kompetitor_total": 58,
+          "trafik": 96.2,
+          "sewa_jt": 54.9,
+          "pertumbuhan_daya_beli_pct": 6.8,
+          "pertumbuhan_kompetitor_pct": 7.4
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 82.7,
+          "kompetitor_total": 58,
+          "trafik": 99.0,
+          "sewa_jt": 55.1,
+          "pertumbuhan_daya_beli_pct": 7.4,
+          "pertumbuhan_kompetitor_pct": 7.4
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 83.7,
+          "kompetitor_total": 58,
+          "trafik": 116.5,
+          "sewa_jt": 55.4,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 7.4
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 84.5,
+          "kompetitor_total": 59,
+          "trafik": 120.1,
+          "sewa_jt": 55.7,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 9.3
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 84.9,
+          "kompetitor_total": 59,
+          "trafik": 104.6,
+          "sewa_jt": 56.0,
+          "pertumbuhan_daya_beli_pct": 10.3,
+          "pertumbuhan_kompetitor_pct": 9.3
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 85.5,
+          "kompetitor_total": 59,
+          "trafik": 103.1,
+          "sewa_jt": 56.3,
+          "pertumbuhan_daya_beli_pct": 11.0,
+          "pertumbuhan_kompetitor_pct": 9.3
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 86.1,
+          "kompetitor_total": 60,
+          "trafik": 107.3,
+          "sewa_jt": 56.6,
+          "pertumbuhan_daya_beli_pct": 11.8,
+          "pertumbuhan_kompetitor_pct": 11.1
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 87.0,
+          "kompetitor_total": 60,
+          "trafik": 126.2,
+          "sewa_jt": 56.9,
+          "pertumbuhan_daya_beli_pct": 13.0,
+          "pertumbuhan_kompetitor_pct": 11.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 87.1,
+          "kompetitor_total": 60,
+          "trafik": 122.5,
+          "sewa_jt": 57.1,
+          "pertumbuhan_daya_beli_pct": 13.1,
+          "pertumbuhan_kompetitor_pct": 11.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 87.0,
+          "kompetitor_total": 60,
+          "trafik": 106.6,
+          "sewa_jt": 57.4,
+          "pertumbuhan_daya_beli_pct": 13.0,
+          "pertumbuhan_kompetitor_pct": 11.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 87.3,
+          "kompetitor_total": 61,
+          "trafik": 108.2,
+          "sewa_jt": 57.7,
+          "pertumbuhan_daya_beli_pct": 13.4,
+          "pertumbuhan_kompetitor_pct": 13.0
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 88.2,
+          "kompetitor_total": 61,
+          "trafik": 122.3,
+          "sewa_jt": 58.0,
+          "pertumbuhan_daya_beli_pct": 14.5,
+          "pertumbuhan_kompetitor_pct": 13.0
+        }
+      ]
+    },
+    {
+      "id": "tegal-barat",
+      "nama": "Tegal Barat (Kejambon)",
+      "kota": "Kota Tegal",
+      "zona": "pantura-barat",
+      "koordinat": [
+        190.0,
+        158.0
+      ],
+      "anchor": "Dekat Stasiun Tegal & Alun-alun",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 8150,
+      "umk_juta": 2.38,
+      "pengeluaran_per_kapita_rb": 1650,
+      "daya_beli_index": 76,
+      "aksesibilitas": 85,
+      "sewa_ruko_jt": 38,
+      "sewa_min_jt": 26,
+      "sewa_max_jt": 56,
+      "kompetitor": {
+        "coffee": 11,
+        "laundry": 13,
+        "retail": 14
+      },
+      "skor_sektor": {
+        "coffee": 82,
+        "laundry": 79,
+        "retail": 78
+      },
+      "daya_beli_growth": 14.9,
+      "kompetitor_growth": 7.6,
+      "sewa_kenaikan_6b": 3.9,
+      "kejenuhan_saat_ini": 38,
+      "kejenuhan_6b": 42,
+      "catatan": "Hub transit Pantura Barat dengan persaingan F&B specialty masih rendah dan biaya sewa ekonomis.",
+      "skor_peluang": 80,
+      "kompetitor_total": 38,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 66.0,
+          "kompetitor_total": 35,
+          "trafik": 89.8,
+          "sewa_jt": 35.0,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 66.3,
+          "kompetitor_total": 35,
+          "trafik": 92.0,
+          "sewa_jt": 35.1,
+          "pertumbuhan_daya_beli_pct": 0.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 66.9,
+          "kompetitor_total": 36,
+          "trafik": 107.6,
+          "sewa_jt": 35.3,
+          "pertumbuhan_daya_beli_pct": 1.4,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 67.4,
+          "kompetitor_total": 36,
+          "trafik": 110.5,
+          "sewa_jt": 35.4,
+          "pertumbuhan_daya_beli_pct": 2.1,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 67.7,
+          "kompetitor_total": 36,
+          "trafik": 96.0,
+          "sewa_jt": 35.5,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 68.4,
+          "kompetitor_total": 36,
+          "trafik": 94.9,
+          "sewa_jt": 35.7,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 69.2,
+          "kompetitor_total": 36,
+          "trafik": 99.2,
+          "sewa_jt": 35.8,
+          "pertumbuhan_daya_beli_pct": 4.8,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 70.1,
+          "kompetitor_total": 36,
+          "trafik": 117.3,
+          "sewa_jt": 35.9,
+          "pertumbuhan_daya_beli_pct": 6.2,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 70.4,
+          "kompetitor_total": 36,
+          "trafik": 114.3,
+          "sewa_jt": 36.0,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 70.3,
+          "kompetitor_total": 36,
+          "trafik": 99.7,
+          "sewa_jt": 36.2,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 70.5,
+          "kompetitor_total": 36,
+          "trafik": 100.8,
+          "sewa_jt": 36.3,
+          "pertumbuhan_daya_beli_pct": 6.8,
+          "pertumbuhan_kompetitor_pct": 2.9
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 71.0,
+          "kompetitor_total": 37,
+          "trafik": 113.4,
+          "sewa_jt": 36.4,
+          "pertumbuhan_daya_beli_pct": 7.6,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 70.8,
+          "kompetitor_total": 37,
+          "trafik": 88.9,
+          "sewa_jt": 36.6,
+          "pertumbuhan_daya_beli_pct": 7.3,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 71.4,
+          "kompetitor_total": 37,
+          "trafik": 91.9,
+          "sewa_jt": 36.7,
+          "pertumbuhan_daya_beli_pct": 8.2,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 72.4,
+          "kompetitor_total": 37,
+          "trafik": 108.5,
+          "sewa_jt": 36.8,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 73.2,
+          "kompetitor_total": 37,
+          "trafik": 112.0,
+          "sewa_jt": 37.0,
+          "pertumbuhan_daya_beli_pct": 10.9,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 73.5,
+          "kompetitor_total": 37,
+          "trafik": 97.5,
+          "sewa_jt": 37.1,
+          "pertumbuhan_daya_beli_pct": 11.4,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 73.9,
+          "kompetitor_total": 37,
+          "trafik": 95.7,
+          "sewa_jt": 37.2,
+          "pertumbuhan_daya_beli_pct": 12.0,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 74.3,
+          "kompetitor_total": 37,
+          "trafik": 99.1,
+          "sewa_jt": 37.3,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 5.7
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 74.9,
+          "kompetitor_total": 38,
+          "trafik": 116.3,
+          "sewa_jt": 37.5,
+          "pertumbuhan_daya_beli_pct": 13.5,
+          "pertumbuhan_kompetitor_pct": 8.6
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 75.0,
+          "kompetitor_total": 38,
+          "trafik": 112.8,
+          "sewa_jt": 37.6,
+          "pertumbuhan_daya_beli_pct": 13.6,
+          "pertumbuhan_kompetitor_pct": 8.6
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 74.9,
+          "kompetitor_total": 38,
+          "trafik": 98.3,
+          "sewa_jt": 37.7,
+          "pertumbuhan_daya_beli_pct": 13.5,
+          "pertumbuhan_kompetitor_pct": 8.6
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 75.3,
+          "kompetitor_total": 38,
+          "trafik": 100.1,
+          "sewa_jt": 37.9,
+          "pertumbuhan_daya_beli_pct": 14.1,
+          "pertumbuhan_kompetitor_pct": 8.6
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 76.2,
+          "kompetitor_total": 38,
+          "trafik": 113.6,
+          "sewa_jt": 38.0,
+          "pertumbuhan_daya_beli_pct": 15.5,
+          "pertumbuhan_kompetitor_pct": 8.6
+        }
+      ]
+    },
+    {
+      "id": "pekalongan-barat",
+      "nama": "Pekalongan Barat (Medono)",
+      "kota": "Kota Pekalongan",
+      "zona": "pekalongan-kendal",
+      "koordinat": [
+        331.0,
+        166.0
+      ],
+      "anchor": "Dekat Stasiun Pekalongan & Sentra Niaga Batik",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 7820,
+      "umk_juta": 2.54,
+      "pengeluaran_per_kapita_rb": 1720,
+      "daya_beli_index": 78,
+      "aksesibilitas": 82,
+      "sewa_ruko_jt": 40,
+      "sewa_min_jt": 27,
+      "sewa_max_jt": 58,
+      "kompetitor": {
+        "coffee": 10,
+        "laundry": 12,
+        "retail": 13
+      },
+      "skor_sektor": {
+        "coffee": 83,
+        "laundry": 77,
+        "retail": 79
+      },
+      "daya_beli_growth": 15.2,
+      "kompetitor_growth": 7.2,
+      "sewa_kenaikan_6b": 3.7,
+      "kejenuhan_saat_ini": 36,
+      "kejenuhan_6b": 40,
+      "catatan": "Perputaran uang perdagangan batik cepat; minim kompetitor ritel & kopi modern di sekitar Medono.",
+      "skor_peluang": 80,
+      "kompetitor_total": 35,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 67.3,
+          "kompetitor_total": 33,
+          "trafik": 85.9,
+          "sewa_jt": 37.0,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 67.7,
+          "kompetitor_total": 33,
+          "trafik": 88.3,
+          "sewa_jt": 37.1,
+          "pertumbuhan_daya_beli_pct": 0.6,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 68.5,
+          "kompetitor_total": 33,
+          "trafik": 103.8,
+          "sewa_jt": 37.3,
+          "pertumbuhan_daya_beli_pct": 1.8,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 69.3,
+          "kompetitor_total": 33,
+          "trafik": 107.0,
+          "sewa_jt": 37.4,
+          "pertumbuhan_daya_beli_pct": 3.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 69.7,
+          "kompetitor_total": 33,
+          "trafik": 93.2,
+          "sewa_jt": 37.5,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 70.3,
+          "kompetitor_total": 33,
+          "trafik": 92.0,
+          "sewa_jt": 37.6,
+          "pertumbuhan_daya_beli_pct": 4.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 70.9,
+          "kompetitor_total": 33,
+          "trafik": 95.9,
+          "sewa_jt": 37.8,
+          "pertumbuhan_daya_beli_pct": 5.3,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 71.7,
+          "kompetitor_total": 33,
+          "trafik": 112.9,
+          "sewa_jt": 37.9,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 71.9,
+          "kompetitor_total": 33,
+          "trafik": 109.6,
+          "sewa_jt": 38.0,
+          "pertumbuhan_daya_beli_pct": 6.8,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 71.7,
+          "kompetitor_total": 34,
+          "trafik": 95.3,
+          "sewa_jt": 38.2,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 72.0,
+          "kompetitor_total": 34,
+          "trafik": 96.6,
+          "sewa_jt": 38.3,
+          "pertumbuhan_daya_beli_pct": 7.0,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 72.7,
+          "kompetitor_total": 34,
+          "trafik": 109.0,
+          "sewa_jt": 38.4,
+          "pertumbuhan_daya_beli_pct": 8.0,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 72.7,
+          "kompetitor_total": 34,
+          "trafik": 85.8,
+          "sewa_jt": 38.6,
+          "pertumbuhan_daya_beli_pct": 8.0,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 73.4,
+          "kompetitor_total": 34,
+          "trafik": 89.1,
+          "sewa_jt": 38.7,
+          "pertumbuhan_daya_beli_pct": 9.1,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 74.5,
+          "kompetitor_total": 34,
+          "trafik": 105.2,
+          "sewa_jt": 38.8,
+          "pertumbuhan_daya_beli_pct": 10.7,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 75.2,
+          "kompetitor_total": 34,
+          "trafik": 108.4,
+          "sewa_jt": 39.0,
+          "pertumbuhan_daya_beli_pct": 11.7,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 75.4,
+          "kompetitor_total": 34,
+          "trafik": 94.1,
+          "sewa_jt": 39.1,
+          "pertumbuhan_daya_beli_pct": 12.0,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 75.6,
+          "kompetitor_total": 34,
+          "trafik": 91.9,
+          "sewa_jt": 39.2,
+          "pertumbuhan_daya_beli_pct": 12.3,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 75.9,
+          "kompetitor_total": 34,
+          "trafik": 94.9,
+          "sewa_jt": 39.3,
+          "pertumbuhan_daya_beli_pct": 12.8,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 76.5,
+          "kompetitor_total": 35,
+          "trafik": 111.4,
+          "sewa_jt": 39.5,
+          "pertumbuhan_daya_beli_pct": 13.7,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 76.7,
+          "kompetitor_total": 35,
+          "trafik": 108.2,
+          "sewa_jt": 39.6,
+          "pertumbuhan_daya_beli_pct": 14.0,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 76.8,
+          "kompetitor_total": 35,
+          "trafik": 94.6,
+          "sewa_jt": 39.7,
+          "pertumbuhan_daya_beli_pct": 14.1,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 77.5,
+          "kompetitor_total": 35,
+          "trafik": 96.8,
+          "sewa_jt": 39.9,
+          "pertumbuhan_daya_beli_pct": 15.2,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 78.5,
+          "kompetitor_total": 35,
+          "trafik": 110.1,
+          "sewa_jt": 40.0,
+          "pertumbuhan_daya_beli_pct": 16.6,
+          "pertumbuhan_kompetitor_pct": 6.1
+        }
+      ]
+    },
+    {
+      "id": "ungaran-barat",
+      "nama": "Ungaran Barat (Alun-alun)",
+      "kota": "Kab. Semarang",
+      "zona": "semarang-raya",
+      "koordinat": [
+        520.0,
+        234.0
+      ],
+      "anchor": "Koridor Tol Ungaran & Kawasan Pabrik",
+      "tipe_area": "Industri",
+      "kepadatan_penduduk": 4680,
+      "umk_juta": 2.75,
+      "pengeluaran_per_kapita_rb": 1790,
+      "daya_beli_index": 80,
+      "aksesibilitas": 83,
+      "sewa_ruko_jt": 41,
+      "sewa_min_jt": 29,
+      "sewa_max_jt": 59,
+      "kompetitor": {
+        "coffee": 13,
+        "laundry": 15,
+        "retail": 12
+      },
+      "skor_sektor": {
+        "coffee": 78,
+        "laundry": 83,
+        "retail": 80
+      },
+      "daya_beli_growth": 16.1,
+      "kompetitor_growth": 9.1,
+      "sewa_kenaikan_6b": 4.6,
+      "kejenuhan_saat_ini": 42,
+      "kejenuhan_6b": 47,
+      "catatan": "Ekspansi pekerja industri & perumahan penyangga Semarang mendorong permintaan laundry dan ritel harian.",
+      "skor_peluang": 80,
+      "kompetitor_total": 40,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 68.4,
+          "kompetitor_total": 37,
+          "trafik": 78.5,
+          "sewa_jt": 37.2,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 69.0,
+          "kompetitor_total": 37,
+          "trafik": 81.1,
+          "sewa_jt": 37.4,
+          "pertumbuhan_daya_beli_pct": 0.9,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 70.0,
+          "kompetitor_total": 37,
+          "trafik": 95.7,
+          "sewa_jt": 37.6,
+          "pertumbuhan_daya_beli_pct": 2.3,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 70.8,
+          "kompetitor_total": 37,
+          "trafik": 98.8,
+          "sewa_jt": 37.7,
+          "pertumbuhan_daya_beli_pct": 3.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 71.2,
+          "kompetitor_total": 37,
+          "trafik": 86.2,
+          "sewa_jt": 37.9,
+          "pertumbuhan_daya_beli_pct": 4.1,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 71.8,
+          "kompetitor_total": 37,
+          "trafik": 84.8,
+          "sewa_jt": 38.1,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 72.3,
+          "kompetitor_total": 38,
+          "trafik": 87.9,
+          "sewa_jt": 38.2,
+          "pertumbuhan_daya_beli_pct": 5.7,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 72.9,
+          "kompetitor_total": 38,
+          "trafik": 103.1,
+          "sewa_jt": 38.4,
+          "pertumbuhan_daya_beli_pct": 6.6,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 73.1,
+          "kompetitor_total": 38,
+          "trafik": 99.9,
+          "sewa_jt": 38.5,
+          "pertumbuhan_daya_beli_pct": 6.9,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 73.0,
+          "kompetitor_total": 38,
+          "trafik": 86.9,
+          "sewa_jt": 38.7,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 73.5,
+          "kompetitor_total": 38,
+          "trafik": 88.4,
+          "sewa_jt": 38.9,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 74.4,
+          "kompetitor_total": 38,
+          "trafik": 100.3,
+          "sewa_jt": 39.0,
+          "pertumbuhan_daya_beli_pct": 8.8,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 74.5,
+          "kompetitor_total": 38,
+          "trafik": 79.3,
+          "sewa_jt": 39.2,
+          "pertumbuhan_daya_beli_pct": 8.9,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 75.3,
+          "kompetitor_total": 39,
+          "trafik": 82.5,
+          "sewa_jt": 39.4,
+          "pertumbuhan_daya_beli_pct": 10.1,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 76.4,
+          "kompetitor_total": 39,
+          "trafik": 97.1,
+          "sewa_jt": 39.5,
+          "pertumbuhan_daya_beli_pct": 11.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 77.0,
+          "kompetitor_total": 39,
+          "trafik": 99.7,
+          "sewa_jt": 39.7,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 77.0,
+          "kompetitor_total": 39,
+          "trafik": 86.1,
+          "sewa_jt": 39.9,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 77.2,
+          "kompetitor_total": 39,
+          "trafik": 83.8,
+          "sewa_jt": 40.0,
+          "pertumbuhan_daya_beli_pct": 12.9,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 77.5,
+          "kompetitor_total": 39,
+          "trafik": 86.4,
+          "sewa_jt": 40.2,
+          "pertumbuhan_daya_beli_pct": 13.3,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 78.2,
+          "kompetitor_total": 39,
+          "trafik": 101.7,
+          "sewa_jt": 40.3,
+          "pertumbuhan_daya_beli_pct": 14.3,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 78.6,
+          "kompetitor_total": 40,
+          "trafik": 99.2,
+          "sewa_jt": 40.5,
+          "pertumbuhan_daya_beli_pct": 14.9,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 78.9,
+          "kompetitor_total": 40,
+          "trafik": 87.2,
+          "sewa_jt": 40.7,
+          "pertumbuhan_daya_beli_pct": 15.4,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 79.7,
+          "kompetitor_total": 40,
+          "trafik": 89.5,
+          "sewa_jt": 40.8,
+          "pertumbuhan_daya_beli_pct": 16.5,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 80.8,
+          "kompetitor_total": 40,
+          "trafik": 101.8,
+          "sewa_jt": 41.0,
+          "pertumbuhan_daya_beli_pct": 18.1,
+          "pertumbuhan_kompetitor_pct": 8.1
+        }
+      ]
+    },
+    {
+      "id": "klaten-tengah",
+      "nama": "Klaten Tengah (Stasiun Klaten)",
+      "kota": "Kab. Klaten",
+      "zona": "solo-raya",
+      "koordinat": [
+        578.0,
+        367.0
+      ],
+      "anchor": "Dekat Stasiun KRL Jogja–Solo & Alun-alun",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 5490,
+      "umk_juta": 2.39,
+      "pengeluaran_per_kapita_rb": 1580,
+      "daya_beli_index": 74,
+      "aksesibilitas": 87,
+      "sewa_ruko_jt": 34,
+      "sewa_min_jt": 23,
+      "sewa_max_jt": 49,
+      "kompetitor": {
+        "coffee": 12,
+        "laundry": 11,
+        "retail": 13
+      },
+      "skor_sektor": {
+        "coffee": 76,
+        "laundry": 81,
+        "retail": 79
+      },
+      "daya_beli_growth": 15.6,
+      "kompetitor_growth": 8.8,
+      "sewa_kenaikan_6b": 4.1,
+      "kejenuhan_saat_ini": 39,
+      "kejenuhan_6b": 43,
+      "catatan": "Efek KRL Jogja–Solo meningkatkan mobilitas komuter; sewa ruko termurah di koridor tengah-selatan.",
+      "skor_peluang": 78,
+      "kompetitor_total": 36,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 63.5,
+          "kompetitor_total": 33,
+          "trafik": 83.9,
+          "sewa_jt": 31.2,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 64.2,
+          "kompetitor_total": 33,
+          "trafik": 87.1,
+          "sewa_jt": 31.3,
+          "pertumbuhan_daya_beli_pct": 1.1,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 65.3,
+          "kompetitor_total": 33,
+          "trafik": 102.8,
+          "sewa_jt": 31.4,
+          "pertumbuhan_daya_beli_pct": 2.8,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 66.0,
+          "kompetitor_total": 33,
+          "trafik": 106.0,
+          "sewa_jt": 31.6,
+          "pertumbuhan_daya_beli_pct": 3.9,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 66.2,
+          "kompetitor_total": 34,
+          "trafik": 92.1,
+          "sewa_jt": 31.7,
+          "pertumbuhan_daya_beli_pct": 4.3,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 66.6,
+          "kompetitor_total": 34,
+          "trafik": 90.2,
+          "sewa_jt": 31.8,
+          "pertumbuhan_daya_beli_pct": 4.9,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 66.9,
+          "kompetitor_total": 34,
+          "trafik": 93.2,
+          "sewa_jt": 31.9,
+          "pertumbuhan_daya_beli_pct": 5.4,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 67.4,
+          "kompetitor_total": 34,
+          "trafik": 109.3,
+          "sewa_jt": 32.0,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 67.5,
+          "kompetitor_total": 34,
+          "trafik": 106.1,
+          "sewa_jt": 32.2,
+          "pertumbuhan_daya_beli_pct": 6.3,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 67.6,
+          "kompetitor_total": 34,
+          "trafik": 92.6,
+          "sewa_jt": 32.3,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 68.2,
+          "kompetitor_total": 34,
+          "trafik": 94.6,
+          "sewa_jt": 32.4,
+          "pertumbuhan_daya_beli_pct": 7.4,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 69.1,
+          "kompetitor_total": 34,
+          "trafik": 107.6,
+          "sewa_jt": 32.5,
+          "pertumbuhan_daya_beli_pct": 8.8,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 69.3,
+          "kompetitor_total": 35,
+          "trafik": 85.3,
+          "sewa_jt": 32.7,
+          "pertumbuhan_daya_beli_pct": 9.1,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 70.0,
+          "kompetitor_total": 35,
+          "trafik": 88.5,
+          "sewa_jt": 32.8,
+          "pertumbuhan_daya_beli_pct": 10.2,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 70.9,
+          "kompetitor_total": 35,
+          "trafik": 103.6,
+          "sewa_jt": 32.9,
+          "pertumbuhan_daya_beli_pct": 11.7,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 71.2,
+          "kompetitor_total": 35,
+          "trafik": 105.9,
+          "sewa_jt": 33.0,
+          "pertumbuhan_daya_beli_pct": 12.1,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 71.1,
+          "kompetitor_total": 35,
+          "trafik": 91.2,
+          "sewa_jt": 33.1,
+          "pertumbuhan_daya_beli_pct": 12.0,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 71.2,
+          "kompetitor_total": 35,
+          "trafik": 88.7,
+          "sewa_jt": 33.3,
+          "pertumbuhan_daya_beli_pct": 12.1,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 71.5,
+          "kompetitor_total": 35,
+          "trafik": 91.8,
+          "sewa_jt": 33.4,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 72.4,
+          "kompetitor_total": 35,
+          "trafik": 108.6,
+          "sewa_jt": 33.5,
+          "pertumbuhan_daya_beli_pct": 14.0,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 72.9,
+          "kompetitor_total": 36,
+          "trafik": 106.3,
+          "sewa_jt": 33.6,
+          "pertumbuhan_daya_beli_pct": 14.8,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 73.3,
+          "kompetitor_total": 36,
+          "trafik": 93.7,
+          "sewa_jt": 33.8,
+          "pertumbuhan_daya_beli_pct": 15.4,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 74.0,
+          "kompetitor_total": 36,
+          "trafik": 96.1,
+          "sewa_jt": 33.9,
+          "pertumbuhan_daya_beli_pct": 16.5,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 74.9,
+          "kompetitor_total": 36,
+          "trafik": 108.9,
+          "sewa_jt": 34.0,
+          "pertumbuhan_daya_beli_pct": 18.0,
+          "pertumbuhan_kompetitor_pct": 9.1
+        }
+      ]
+    },
+    {
+      "id": "cilacap-tengah",
+      "nama": "Cilacap Tengah (Sidanegara)",
+      "kota": "Kab. Cilacap",
+      "zona": "banyumas-raya",
+      "koordinat": [
+        161.0,
+        372.0
+      ],
+      "anchor": "Kawasan Industri Kilang & Pelabuhan",
+      "tipe_area": "Industri",
+      "kepadatan_penduduk": 4320,
+      "umk_juta": 2.64,
+      "pengeluaran_per_kapita_rb": 1760,
+      "daya_beli_index": 79,
+      "aksesibilitas": 77,
+      "sewa_ruko_jt": 39,
+      "sewa_min_jt": 26,
+      "sewa_max_jt": 57,
+      "kompetitor": {
+        "coffee": 11,
+        "laundry": 14,
+        "retail": 15
+      },
+      "skor_sektor": {
+        "coffee": 75,
+        "laundry": 78,
+        "retail": 76
+      },
+      "daya_beli_growth": 13.8,
+      "kompetitor_growth": 7.9,
+      "sewa_kenaikan_6b": 3.5,
+      "kejenuhan_saat_ini": 40,
+      "kejenuhan_6b": 44,
+      "catatan": "Pendapatan pekerja industri cukup tinggi dengan tingkat persaingan ritel & coffee shop yang masih longgar.",
+      "skor_peluang": 76,
+      "kompetitor_total": 40,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 69.2,
+          "kompetitor_total": 37,
+          "trafik": 73.3,
+          "sewa_jt": 36.2,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 69.9,
+          "kompetitor_total": 37,
+          "trafik": 76.3,
+          "sewa_jt": 36.3,
+          "pertumbuhan_daya_beli_pct": 1.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 70.9,
+          "kompetitor_total": 37,
+          "trafik": 89.9,
+          "sewa_jt": 36.5,
+          "pertumbuhan_daya_beli_pct": 2.5,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 71.5,
+          "kompetitor_total": 37,
+          "trafik": 92.5,
+          "sewa_jt": 36.6,
+          "pertumbuhan_daya_beli_pct": 3.3,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 71.5,
+          "kompetitor_total": 38,
+          "trafik": 80.0,
+          "sewa_jt": 36.7,
+          "pertumbuhan_daya_beli_pct": 3.3,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 71.7,
+          "kompetitor_total": 38,
+          "trafik": 77.9,
+          "sewa_jt": 36.8,
+          "pertumbuhan_daya_beli_pct": 3.6,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 71.9,
+          "kompetitor_total": 38,
+          "trafik": 80.3,
+          "sewa_jt": 36.9,
+          "pertumbuhan_daya_beli_pct": 3.9,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 72.5,
+          "kompetitor_total": 38,
+          "trafik": 94.3,
+          "sewa_jt": 37.1,
+          "pertumbuhan_daya_beli_pct": 4.8,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 72.8,
+          "kompetitor_total": 38,
+          "trafik": 91.9,
+          "sewa_jt": 37.2,
+          "pertumbuhan_daya_beli_pct": 5.2,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 73.0,
+          "kompetitor_total": 38,
+          "trafik": 80.6,
+          "sewa_jt": 37.3,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 73.7,
+          "kompetitor_total": 38,
+          "trafik": 82.7,
+          "sewa_jt": 37.4,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 74.7,
+          "kompetitor_total": 38,
+          "trafik": 94.2,
+          "sewa_jt": 37.5,
+          "pertumbuhan_daya_beli_pct": 7.9,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 74.7,
+          "kompetitor_total": 39,
+          "trafik": 74.7,
+          "sewa_jt": 37.7,
+          "pertumbuhan_daya_beli_pct": 7.9,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 75.2,
+          "kompetitor_total": 39,
+          "trafik": 77.1,
+          "sewa_jt": 37.8,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 75.9,
+          "kompetitor_total": 39,
+          "trafik": 89.9,
+          "sewa_jt": 37.9,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 76.1,
+          "kompetitor_total": 39,
+          "trafik": 91.5,
+          "sewa_jt": 38.0,
+          "pertumbuhan_daya_beli_pct": 10.0,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 75.9,
+          "kompetitor_total": 39,
+          "trafik": 78.6,
+          "sewa_jt": 38.2,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 76.1,
+          "kompetitor_total": 39,
+          "trafik": 76.6,
+          "sewa_jt": 38.3,
+          "pertumbuhan_daya_beli_pct": 10.0,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 76.6,
+          "kompetitor_total": 39,
+          "trafik": 79.6,
+          "sewa_jt": 38.4,
+          "pertumbuhan_daya_beli_pct": 10.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 77.6,
+          "kompetitor_total": 39,
+          "trafik": 94.6,
+          "sewa_jt": 38.5,
+          "pertumbuhan_daya_beli_pct": 12.1,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 78.2,
+          "kompetitor_total": 40,
+          "trafik": 93.0,
+          "sewa_jt": 38.6,
+          "pertumbuhan_daya_beli_pct": 13.0,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 78.6,
+          "kompetitor_total": 40,
+          "trafik": 82.1,
+          "sewa_jt": 38.8,
+          "pertumbuhan_daya_beli_pct": 13.6,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 79.2,
+          "kompetitor_total": 40,
+          "trafik": 84.0,
+          "sewa_jt": 38.9,
+          "pertumbuhan_daya_beli_pct": 14.5,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 79.9,
+          "kompetitor_total": 40,
+          "trafik": 94.7,
+          "sewa_jt": 39.0,
+          "pertumbuhan_daya_beli_pct": 15.5,
+          "pertumbuhan_kompetitor_pct": 8.1
+        }
+      ]
+    },
+    {
+      "id": "magelang-tengah",
+      "nama": "Magelang Tengah (Tidar)",
+      "kota": "Kota Magelang",
+      "zona": "kedu-bagelen",
+      "koordinat": [
+        478.0,
+        311.0
+      ],
+      "anchor": "Dekat Kampus Untidar & Kawasan Akmil",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 7640,
+      "umk_juta": 2.28,
+      "pengeluaran_per_kapita_rb": 1690,
+      "daya_beli_index": 73,
+      "aksesibilitas": 81,
+      "sewa_ruko_jt": 44,
+      "sewa_min_jt": 30,
+      "sewa_max_jt": 64,
+      "kompetitor": {
+        "coffee": 22,
+        "laundry": 18,
+        "retail": 17
+      },
+      "skor_sektor": {
+        "coffee": 67,
+        "laundry": 72,
+        "retail": 69
+      },
+      "daya_beli_growth": 11.4,
+      "kompetitor_growth": 13.2,
+      "sewa_kenaikan_6b": 4.9,
+      "kejenuhan_saat_ini": 58,
+      "kejenuhan_6b": 63,
+      "catatan": "Trafik stabil dari mahasiswa & wisatawan transit Borobudur, namun persaingan kafe mulai meningkat.",
+      "skor_peluang": 69,
+      "kompetitor_total": 57,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 65.5,
+          "kompetitor_total": 50,
+          "trafik": 85.6,
+          "sewa_jt": 39.7,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 66.2,
+          "kompetitor_total": 51,
+          "trafik": 88.9,
+          "sewa_jt": 39.9,
+          "pertumbuhan_daya_beli_pct": 1.1,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 66.9,
+          "kompetitor_total": 51,
+          "trafik": 104.3,
+          "sewa_jt": 40.1,
+          "pertumbuhan_daya_beli_pct": 2.1,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 67.2,
+          "kompetitor_total": 51,
+          "trafik": 106.8,
+          "sewa_jt": 40.3,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 67.0,
+          "kompetitor_total": 52,
+          "trafik": 92.0,
+          "sewa_jt": 40.5,
+          "pertumbuhan_daya_beli_pct": 2.3,
+          "pertumbuhan_kompetitor_pct": 4.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 67.0,
+          "kompetitor_total": 52,
+          "trafik": 89.5,
+          "sewa_jt": 40.6,
+          "pertumbuhan_daya_beli_pct": 2.3,
+          "pertumbuhan_kompetitor_pct": 4.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 67.2,
+          "kompetitor_total": 52,
+          "trafik": 86.9,
+          "sewa_jt": 40.8,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 4.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 67.9,
+          "kompetitor_total": 52,
+          "trafik": 115.8,
+          "sewa_jt": 41.0,
+          "pertumbuhan_daya_beli_pct": 3.7,
+          "pertumbuhan_kompetitor_pct": 4.0
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 68.2,
+          "kompetitor_total": 53,
+          "trafik": 113.3,
+          "sewa_jt": 41.2,
+          "pertumbuhan_daya_beli_pct": 4.1,
+          "pertumbuhan_kompetitor_pct": 6.0
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 68.5,
+          "kompetitor_total": 53,
+          "trafik": 94.1,
+          "sewa_jt": 41.4,
+          "pertumbuhan_daya_beli_pct": 4.6,
+          "pertumbuhan_kompetitor_pct": 6.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 69.1,
+          "kompetitor_total": 53,
+          "trafik": 96.5,
+          "sewa_jt": 41.6,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 6.0
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 69.9,
+          "kompetitor_total": 54,
+          "trafik": 109.5,
+          "sewa_jt": 41.8,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 8.0
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 69.8,
+          "kompetitor_total": 54,
+          "trafik": 86.5,
+          "sewa_jt": 42.0,
+          "pertumbuhan_daya_beli_pct": 6.6,
+          "pertumbuhan_kompetitor_pct": 8.0
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 70.0,
+          "kompetitor_total": 54,
+          "trafik": 88.8,
+          "sewa_jt": 42.1,
+          "pertumbuhan_daya_beli_pct": 6.9,
+          "pertumbuhan_kompetitor_pct": 8.0
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 70.5,
+          "kompetitor_total": 54,
+          "trafik": 103.3,
+          "sewa_jt": 42.3,
+          "pertumbuhan_daya_beli_pct": 7.6,
+          "pertumbuhan_kompetitor_pct": 8.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 70.6,
+          "kompetitor_total": 55,
+          "trafik": 105.3,
+          "sewa_jt": 42.5,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 10.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 70.4,
+          "kompetitor_total": 55,
+          "trafik": 90.6,
+          "sewa_jt": 42.7,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 10.0
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 70.6,
+          "kompetitor_total": 55,
+          "trafik": 88.8,
+          "sewa_jt": 42.9,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 10.0
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 71.2,
+          "kompetitor_total": 56,
+          "trafik": 87.1,
+          "sewa_jt": 43.1,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 72.2,
+          "kompetitor_total": 56,
+          "trafik": 116.9,
+          "sewa_jt": 43.3,
+          "pertumbuhan_daya_beli_pct": 10.2,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 72.7,
+          "kompetitor_total": 56,
+          "trafik": 114.8,
+          "sewa_jt": 43.4,
+          "pertumbuhan_daya_beli_pct": 11.0,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 72.9,
+          "kompetitor_total": 56,
+          "trafik": 95.4,
+          "sewa_jt": 43.6,
+          "pertumbuhan_daya_beli_pct": 11.3,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 73.3,
+          "kompetitor_total": 57,
+          "trafik": 97.1,
+          "sewa_jt": 43.8,
+          "pertumbuhan_daya_beli_pct": 11.9,
+          "pertumbuhan_kompetitor_pct": 14.0
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 73.7,
+          "kompetitor_total": 57,
+          "trafik": 109.1,
+          "sewa_jt": 44.0,
+          "pertumbuhan_daya_beli_pct": 12.5,
+          "pertumbuhan_kompetitor_pct": 14.0
+        }
+      ]
+    },
+    {
+      "id": "laweyan-solo",
+      "nama": "Laweyan (Manahan)",
+      "kota": "Kota Surakarta",
+      "zona": "solo-raya",
+      "koordinat": [
+        638.0,
+        326.0
+      ],
+      "anchor": "Stadion Manahan & Stasiun Purwosari",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 10120,
+      "umk_juta": 2.42,
+      "pengeluaran_per_kapita_rb": 1950,
+      "daya_beli_index": 84,
+      "aksesibilitas": 91,
+      "sewa_ruko_jt": 72,
+      "sewa_min_jt": 48,
+      "sewa_max_jt": 108,
+      "kompetitor": {
+        "coffee": 36,
+        "laundry": 26,
+        "retail": 24
+      },
+      "skor_sektor": {
+        "coffee": 58,
+        "laundry": 66,
+        "retail": 64
+      },
+      "daya_beli_growth": 13.2,
+      "kompetitor_growth": 17.8,
+      "sewa_kenaikan_6b": 7.2,
+      "kejenuhan_saat_ini": 71,
+      "kejenuhan_6b": 76,
+      "catatan": "Daya beli & trafik event sangat kuat, tetapi biaya sewa dan kepadatan brand F&B menuntut diferensiasi tajam.",
+      "skor_peluang": 62,
+      "kompetitor_total": 86,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 74.5,
+          "kompetitor_total": 73,
+          "trafik": 100.7,
+          "sewa_jt": 62.2,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 75.0,
+          "kompetitor_total": 74,
+          "trafik": 104.0,
+          "sewa_jt": 62.6,
+          "pertumbuhan_daya_beli_pct": 0.7,
+          "pertumbuhan_kompetitor_pct": 1.4
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 75.8,
+          "kompetitor_total": 74,
+          "trafik": 121.5,
+          "sewa_jt": 63.0,
+          "pertumbuhan_daya_beli_pct": 1.7,
+          "pertumbuhan_kompetitor_pct": 1.4
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 76.1,
+          "kompetitor_total": 75,
+          "trafik": 124.1,
+          "sewa_jt": 63.4,
+          "pertumbuhan_daya_beli_pct": 2.1,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 75.8,
+          "kompetitor_total": 75,
+          "trafik": 106.7,
+          "sewa_jt": 63.9,
+          "pertumbuhan_daya_beli_pct": 1.7,
+          "pertumbuhan_kompetitor_pct": 2.7
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 76.0,
+          "kompetitor_total": 76,
+          "trafik": 104.1,
+          "sewa_jt": 64.3,
+          "pertumbuhan_daya_beli_pct": 2.0,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 76.4,
+          "kompetitor_total": 76,
+          "trafik": 108.1,
+          "sewa_jt": 64.7,
+          "pertumbuhan_daya_beli_pct": 2.6,
+          "pertumbuhan_kompetitor_pct": 4.1
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 77.4,
+          "kompetitor_total": 77,
+          "trafik": 128.1,
+          "sewa_jt": 65.2,
+          "pertumbuhan_daya_beli_pct": 3.9,
+          "pertumbuhan_kompetitor_pct": 5.5
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 78.0,
+          "kompetitor_total": 78,
+          "trafik": 125.6,
+          "sewa_jt": 65.6,
+          "pertumbuhan_daya_beli_pct": 4.7,
+          "pertumbuhan_kompetitor_pct": 6.8
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 78.4,
+          "kompetitor_total": 78,
+          "trafik": 110.7,
+          "sewa_jt": 66.0,
+          "pertumbuhan_daya_beli_pct": 5.2,
+          "pertumbuhan_kompetitor_pct": 6.8
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 79.0,
+          "kompetitor_total": 79,
+          "trafik": 113.3,
+          "sewa_jt": 66.4,
+          "pertumbuhan_daya_beli_pct": 6.0,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 79.8,
+          "kompetitor_total": 79,
+          "trafik": 127.9,
+          "sewa_jt": 66.9,
+          "pertumbuhan_daya_beli_pct": 7.1,
+          "pertumbuhan_kompetitor_pct": 8.2
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 79.5,
+          "kompetitor_total": 80,
+          "trafik": 100.6,
+          "sewa_jt": 67.3,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 9.6
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 79.8,
+          "kompetitor_total": 80,
+          "trafik": 103.1,
+          "sewa_jt": 67.7,
+          "pertumbuhan_daya_beli_pct": 7.1,
+          "pertumbuhan_kompetitor_pct": 9.6
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 80.3,
+          "kompetitor_total": 81,
+          "trafik": 120.1,
+          "sewa_jt": 68.1,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 11.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 80.6,
+          "kompetitor_total": 81,
+          "trafik": 122.7,
+          "sewa_jt": 68.6,
+          "pertumbuhan_daya_beli_pct": 8.2,
+          "pertumbuhan_kompetitor_pct": 11.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 80.7,
+          "kompetitor_total": 82,
+          "trafik": 106.0,
+          "sewa_jt": 69.0,
+          "pertumbuhan_daya_beli_pct": 8.3,
+          "pertumbuhan_kompetitor_pct": 12.3
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 81.2,
+          "kompetitor_total": 83,
+          "trafik": 104.4,
+          "sewa_jt": 69.4,
+          "pertumbuhan_daya_beli_pct": 9.0,
+          "pertumbuhan_kompetitor_pct": 13.7
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 82.0,
+          "kompetitor_total": 83,
+          "trafik": 109.2,
+          "sewa_jt": 69.9,
+          "pertumbuhan_daya_beli_pct": 10.1,
+          "pertumbuhan_kompetitor_pct": 13.7
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 83.2,
+          "kompetitor_total": 84,
+          "trafik": 129.6,
+          "sewa_jt": 70.3,
+          "pertumbuhan_daya_beli_pct": 11.7,
+          "pertumbuhan_kompetitor_pct": 15.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 83.7,
+          "kompetitor_total": 84,
+          "trafik": 126.9,
+          "sewa_jt": 70.7,
+          "pertumbuhan_daya_beli_pct": 12.3,
+          "pertumbuhan_kompetitor_pct": 15.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 83.7,
+          "kompetitor_total": 85,
+          "trafik": 111.2,
+          "sewa_jt": 71.1,
+          "pertumbuhan_daya_beli_pct": 12.3,
+          "pertumbuhan_kompetitor_pct": 16.4
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 84.0,
+          "kompetitor_total": 85,
+          "trafik": 112.9,
+          "sewa_jt": 71.6,
+          "pertumbuhan_daya_beli_pct": 12.8,
+          "pertumbuhan_kompetitor_pct": 16.4
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 84.5,
+          "kompetitor_total": 86,
+          "trafik": 126.7,
+          "sewa_jt": 72.0,
+          "pertumbuhan_daya_beli_pct": 13.4,
+          "pertumbuhan_kompetitor_pct": 17.8
+        }
+      ]
+    },
+    {
+      "id": "purwokerto-selatan",
+      "nama": "Purwokerto Selatan (Alun-alun)",
+      "kota": "Kab. Banyumas",
+      "zona": "banyumas-raya",
+      "koordinat": [
+        218.0,
+        312.0
+      ],
+      "anchor": "Stasiun Purwokerto & Pusat Komersial",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 6980,
+      "umk_juta": 2.34,
+      "pengeluaran_per_kapita_rb": 1640,
+      "daya_beli_index": 76,
+      "aksesibilitas": 86,
+      "sewa_ruko_jt": 61,
+      "sewa_min_jt": 40,
+      "sewa_max_jt": 88,
+      "kompetitor": {
+        "coffee": 28,
+        "laundry": 21,
+        "retail": 22
+      },
+      "skor_sektor": {
+        "coffee": 61,
+        "laundry": 67,
+        "retail": 65
+      },
+      "daya_beli_growth": 12.6,
+      "kompetitor_growth": 15.1,
+      "sewa_kenaikan_6b": 6.1,
+      "kejenuhan_saat_ini": 65,
+      "kejenuhan_6b": 70,
+      "catatan": "Lokasi prestisius dekat stasiun, namun margin tertekan oleh kenaikan sewa dibanding Purwokerto Utara.",
+      "skor_peluang": 64,
+      "kompetitor_total": 71,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 67.9,
+          "kompetitor_total": 62,
+          "trafik": 88.9,
+          "sewa_jt": 53.8,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 68.2,
+          "kompetitor_total": 62,
+          "trafik": 91.5,
+          "sewa_jt": 54.1,
+          "pertumbuhan_daya_beli_pct": 0.4,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 68.7,
+          "kompetitor_total": 62,
+          "trafik": 106.5,
+          "sewa_jt": 54.4,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 68.9,
+          "kompetitor_total": 63,
+          "trafik": 108.5,
+          "sewa_jt": 54.7,
+          "pertumbuhan_daya_beli_pct": 1.5,
+          "pertumbuhan_kompetitor_pct": 1.6
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 68.7,
+          "kompetitor_total": 63,
+          "trafik": 93.3,
+          "sewa_jt": 55.0,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 1.6
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 68.9,
+          "kompetitor_total": 64,
+          "trafik": 91.3,
+          "sewa_jt": 55.4,
+          "pertumbuhan_daya_beli_pct": 1.5,
+          "pertumbuhan_kompetitor_pct": 3.2
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 69.5,
+          "kompetitor_total": 64,
+          "trafik": 95.2,
+          "sewa_jt": 55.7,
+          "pertumbuhan_daya_beli_pct": 2.4,
+          "pertumbuhan_kompetitor_pct": 3.2
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 70.5,
+          "kompetitor_total": 65,
+          "trafik": 113.2,
+          "sewa_jt": 56.0,
+          "pertumbuhan_daya_beli_pct": 3.8,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 71.1,
+          "kompetitor_total": 65,
+          "trafik": 111.1,
+          "sewa_jt": 56.3,
+          "pertumbuhan_daya_beli_pct": 4.7,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 71.3,
+          "kompetitor_total": 65,
+          "trafik": 97.9,
+          "sewa_jt": 56.6,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 4.8
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 71.8,
+          "kompetitor_total": 66,
+          "trafik": 99.9,
+          "sewa_jt": 56.9,
+          "pertumbuhan_daya_beli_pct": 5.7,
+          "pertumbuhan_kompetitor_pct": 6.5
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 72.3,
+          "kompetitor_total": 66,
+          "trafik": 112.3,
+          "sewa_jt": 57.2,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 6.5
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 71.9,
+          "kompetitor_total": 67,
+          "trafik": 87.9,
+          "sewa_jt": 57.5,
+          "pertumbuhan_daya_beli_pct": 5.9,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 72.1,
+          "kompetitor_total": 67,
+          "trafik": 90.0,
+          "sewa_jt": 57.9,
+          "pertumbuhan_daya_beli_pct": 6.2,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 72.6,
+          "kompetitor_total": 67,
+          "trafik": 105.1,
+          "sewa_jt": 58.2,
+          "pertumbuhan_daya_beli_pct": 6.9,
+          "pertumbuhan_kompetitor_pct": 8.1
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 73.0,
+          "kompetitor_total": 68,
+          "trafik": 107.8,
+          "sewa_jt": 58.5,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 9.7
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 73.2,
+          "kompetitor_total": 68,
+          "trafik": 93.5,
+          "sewa_jt": 58.8,
+          "pertumbuhan_daya_beli_pct": 7.8,
+          "pertumbuhan_kompetitor_pct": 9.7
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 73.8,
+          "kompetitor_total": 69,
+          "trafik": 92.4,
+          "sewa_jt": 59.1,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 11.3
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 74.5,
+          "kompetitor_total": 69,
+          "trafik": 96.7,
+          "sewa_jt": 59.4,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 11.3
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 75.5,
+          "kompetitor_total": 69,
+          "trafik": 114.5,
+          "sewa_jt": 59.7,
+          "pertumbuhan_daya_beli_pct": 11.2,
+          "pertumbuhan_kompetitor_pct": 11.3
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 75.8,
+          "kompetitor_total": 70,
+          "trafik": 111.7,
+          "sewa_jt": 60.1,
+          "pertumbuhan_daya_beli_pct": 11.6,
+          "pertumbuhan_kompetitor_pct": 12.9
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 75.6,
+          "kompetitor_total": 70,
+          "trafik": 97.5,
+          "sewa_jt": 60.4,
+          "pertumbuhan_daya_beli_pct": 11.3,
+          "pertumbuhan_kompetitor_pct": 12.9
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 75.8,
+          "kompetitor_total": 71,
+          "trafik": 98.7,
+          "sewa_jt": 60.7,
+          "pertumbuhan_daya_beli_pct": 11.6,
+          "pertumbuhan_kompetitor_pct": 14.5
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 76.2,
+          "kompetitor_total": 71,
+          "trafik": 110.8,
+          "sewa_jt": 61.0,
+          "pertumbuhan_daya_beli_pct": 12.2,
+          "pertumbuhan_kompetitor_pct": 14.5
+        }
+      ]
+    },
+    {
+      "id": "pati-kota",
+      "nama": "Pati Kota (Simpang Lima Pati)",
+      "kota": "Kab. Pati",
+      "zona": "muria-raya",
+      "koordinat": [
+        694.0,
+        128.0
+      ],
+      "anchor": "Pusat Pemerintahan & Jalur Pantura Timur",
+      "tipe_area": "Perumahan",
+      "kepadatan_penduduk": 4120,
+      "umk_juta": 2.33,
+      "pengeluaran_per_kapita_rb": 1490,
+      "daya_beli_index": 68,
+      "aksesibilitas": 74,
+      "sewa_ruko_jt": 32,
+      "sewa_min_jt": 21,
+      "sewa_max_jt": 46,
+      "kompetitor": {
+        "coffee": 10,
+        "laundry": 12,
+        "retail": 14
+      },
+      "skor_sektor": {
+        "coffee": 66,
+        "laundry": 69,
+        "retail": 71
+      },
+      "daya_beli_growth": 10.8,
+      "kompetitor_growth": 8.1,
+      "sewa_kenaikan_6b": 3.2,
+      "kejenuhan_saat_ini": 37,
+      "kejenuhan_6b": 40,
+      "catatan": "Biaya masuk rendah & kompetitor sedikit, namun pertumbuhan trafik konsumen menengah cenderung moderat.",
+      "skor_peluang": 68,
+      "kompetitor_total": 36,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 61.7,
+          "kompetitor_total": 33,
+          "trafik": 71.7,
+          "sewa_jt": 29.9,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 61.8,
+          "kompetitor_total": 33,
+          "trafik": 73.4,
+          "sewa_jt": 30.0,
+          "pertumbuhan_daya_beli_pct": 0.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 62.1,
+          "kompetitor_total": 34,
+          "trafik": 85.2,
+          "sewa_jt": 30.1,
+          "pertumbuhan_daya_beli_pct": 0.6,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 62.2,
+          "kompetitor_total": 34,
+          "trafik": 86.8,
+          "sewa_jt": 30.2,
+          "pertumbuhan_daya_beli_pct": 0.8,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 62.1,
+          "kompetitor_total": 34,
+          "trafik": 74.9,
+          "sewa_jt": 30.3,
+          "pertumbuhan_daya_beli_pct": 0.6,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 62.5,
+          "kompetitor_total": 34,
+          "trafik": 73.6,
+          "sewa_jt": 30.4,
+          "pertumbuhan_daya_beli_pct": 1.3,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 63.1,
+          "kompetitor_total": 34,
+          "trafik": 77.2,
+          "sewa_jt": 30.4,
+          "pertumbuhan_daya_beli_pct": 2.3,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 64.0,
+          "kompetitor_total": 34,
+          "trafik": 91.9,
+          "sewa_jt": 30.5,
+          "pertumbuhan_daya_beli_pct": 3.7,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 64.5,
+          "kompetitor_total": 34,
+          "trafik": 90.2,
+          "sewa_jt": 30.6,
+          "pertumbuhan_daya_beli_pct": 4.5,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 64.5,
+          "kompetitor_total": 34,
+          "trafik": 79.3,
+          "sewa_jt": 30.7,
+          "pertumbuhan_daya_beli_pct": 4.5,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 64.7,
+          "kompetitor_total": 34,
+          "trafik": 80.4,
+          "sewa_jt": 30.8,
+          "pertumbuhan_daya_beli_pct": 4.9,
+          "pertumbuhan_kompetitor_pct": 3.0
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 65.0,
+          "kompetitor_total": 35,
+          "trafik": 90.1,
+          "sewa_jt": 30.9,
+          "pertumbuhan_daya_beli_pct": 5.3,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 64.5,
+          "kompetitor_total": 35,
+          "trafik": 70.2,
+          "sewa_jt": 31.0,
+          "pertumbuhan_daya_beli_pct": 4.5,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 64.7,
+          "kompetitor_total": 35,
+          "trafik": 72.0,
+          "sewa_jt": 31.1,
+          "pertumbuhan_daya_beli_pct": 4.9,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 65.3,
+          "kompetitor_total": 35,
+          "trafik": 84.5,
+          "sewa_jt": 31.2,
+          "pertumbuhan_daya_beli_pct": 5.8,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 65.8,
+          "kompetitor_total": 35,
+          "trafik": 87.1,
+          "sewa_jt": 31.3,
+          "pertumbuhan_daya_beli_pct": 6.6,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 66.0,
+          "kompetitor_total": 35,
+          "trafik": 76.0,
+          "sewa_jt": 31.4,
+          "pertumbuhan_daya_beli_pct": 7.0,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 66.6,
+          "kompetitor_total": 35,
+          "trafik": 75.1,
+          "sewa_jt": 31.5,
+          "pertumbuhan_daya_beli_pct": 7.9,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 67.1,
+          "kompetitor_total": 35,
+          "trafik": 78.5,
+          "sewa_jt": 31.5,
+          "pertumbuhan_daya_beli_pct": 8.8,
+          "pertumbuhan_kompetitor_pct": 6.1
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 67.7,
+          "kompetitor_total": 36,
+          "trafik": 92.5,
+          "sewa_jt": 31.6,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 67.8,
+          "kompetitor_total": 36,
+          "trafik": 89.8,
+          "sewa_jt": 31.7,
+          "pertumbuhan_daya_beli_pct": 9.9,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 67.5,
+          "kompetitor_total": 36,
+          "trafik": 78.0,
+          "sewa_jt": 31.8,
+          "pertumbuhan_daya_beli_pct": 9.4,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 67.6,
+          "kompetitor_total": 36,
+          "trafik": 78.9,
+          "sewa_jt": 31.9,
+          "pertumbuhan_daya_beli_pct": 9.6,
+          "pertumbuhan_kompetitor_pct": 9.1
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 68.0,
+          "kompetitor_total": 36,
+          "trafik": 88.9,
+          "sewa_jt": 32.0,
+          "pertumbuhan_daya_beli_pct": 10.2,
+          "pertumbuhan_kompetitor_pct": 9.1
+        }
+      ]
+    },
+    {
+      "id": "sragen-kota",
+      "nama": "Sragen Kota (Taman Asri)",
+      "kota": "Kab. Sragen",
+      "zona": "solo-raya",
+      "koordinat": [
+        688.0,
+        299.0
+      ],
+      "anchor": "Koridor Solo–Sragen & Stasiun Sragen",
+      "tipe_area": "Perumahan",
+      "kepadatan_penduduk": 3950,
+      "umk_juta": 2.18,
+      "pengeluaran_per_kapita_rb": 1440,
+      "daya_beli_index": 65,
+      "aksesibilitas": 75,
+      "sewa_ruko_jt": 29,
+      "sewa_min_jt": 19,
+      "sewa_max_jt": 42,
+      "kompetitor": {
+        "coffee": 9,
+        "laundry": 10,
+        "retail": 12
+      },
+      "skor_sektor": {
+        "coffee": 64,
+        "laundry": 68,
+        "retail": 70
+      },
+      "daya_beli_growth": 11.2,
+      "kompetitor_growth": 7.4,
+      "sewa_kenaikan_6b": 2.9,
+      "kejenuhan_saat_ini": 34,
+      "kejenuhan_6b": 37,
+      "catatan": "Sewa ruko terendah di Jawa Tengah dengan persaingan minim; ideal untuk UMKM rintisan berbudget hemat.",
+      "skor_peluang": 67,
+      "kompetitor_total": 31,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 58.5,
+          "kompetitor_total": 29,
+          "trafik": 71.5,
+          "sewa_jt": 27.3,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 58.6,
+          "kompetitor_total": 29,
+          "trafik": 73.1,
+          "sewa_jt": 27.3,
+          "pertumbuhan_daya_beli_pct": 0.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 58.9,
+          "kompetitor_total": 29,
+          "trafik": 85.1,
+          "sewa_jt": 27.4,
+          "pertumbuhan_daya_beli_pct": 0.7,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 59.2,
+          "kompetitor_total": 29,
+          "trafik": 87.1,
+          "sewa_jt": 27.5,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 59.3,
+          "kompetitor_total": 29,
+          "trafik": 75.5,
+          "sewa_jt": 27.6,
+          "pertumbuhan_daya_beli_pct": 1.4,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 59.8,
+          "kompetitor_total": 29,
+          "trafik": 74.7,
+          "sewa_jt": 27.6,
+          "pertumbuhan_daya_beli_pct": 2.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 60.4,
+          "kompetitor_total": 29,
+          "trafik": 78.3,
+          "sewa_jt": 27.7,
+          "pertumbuhan_daya_beli_pct": 3.2,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 61.3,
+          "kompetitor_total": 30,
+          "trafik": 92.9,
+          "sewa_jt": 27.8,
+          "pertumbuhan_daya_beli_pct": 4.8,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 61.5,
+          "kompetitor_total": 30,
+          "trafik": 90.8,
+          "sewa_jt": 27.9,
+          "pertumbuhan_daya_beli_pct": 5.1,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 61.4,
+          "kompetitor_total": 30,
+          "trafik": 79.3,
+          "sewa_jt": 27.9,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 61.5,
+          "kompetitor_total": 30,
+          "trafik": 80.2,
+          "sewa_jt": 28.0,
+          "pertumbuhan_daya_beli_pct": 5.1,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 61.8,
+          "kompetitor_total": 30,
+          "trafik": 89.9,
+          "sewa_jt": 28.1,
+          "pertumbuhan_daya_beli_pct": 5.6,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 61.4,
+          "kompetitor_total": 30,
+          "trafik": 70.2,
+          "sewa_jt": 28.2,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 61.7,
+          "kompetitor_total": 30,
+          "trafik": 72.3,
+          "sewa_jt": 28.2,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 62.5,
+          "kompetitor_total": 30,
+          "trafik": 85.3,
+          "sewa_jt": 28.3,
+          "pertumbuhan_daya_beli_pct": 6.8,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 63.1,
+          "kompetitor_total": 30,
+          "trafik": 88.2,
+          "sewa_jt": 28.4,
+          "pertumbuhan_daya_beli_pct": 7.9,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 63.3,
+          "kompetitor_total": 30,
+          "trafik": 77.0,
+          "sewa_jt": 28.5,
+          "pertumbuhan_daya_beli_pct": 8.2,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 63.7,
+          "kompetitor_total": 30,
+          "trafik": 75.9,
+          "sewa_jt": 28.5,
+          "pertumbuhan_daya_beli_pct": 8.9,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 64.1,
+          "kompetitor_total": 31,
+          "trafik": 78.9,
+          "sewa_jt": 28.6,
+          "pertumbuhan_daya_beli_pct": 9.6,
+          "pertumbuhan_kompetitor_pct": 6.9
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 64.5,
+          "kompetitor_total": 31,
+          "trafik": 92.5,
+          "sewa_jt": 28.7,
+          "pertumbuhan_daya_beli_pct": 10.3,
+          "pertumbuhan_kompetitor_pct": 6.9
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 64.5,
+          "kompetitor_total": 31,
+          "trafik": 89.6,
+          "sewa_jt": 28.8,
+          "pertumbuhan_daya_beli_pct": 10.3,
+          "pertumbuhan_kompetitor_pct": 6.9
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 64.2,
+          "kompetitor_total": 31,
+          "trafik": 77.8,
+          "sewa_jt": 28.8,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 6.9
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 64.4,
+          "kompetitor_total": 31,
+          "trafik": 79.0,
+          "sewa_jt": 28.9,
+          "pertumbuhan_daya_beli_pct": 10.1,
+          "pertumbuhan_kompetitor_pct": 6.9
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 65.0,
+          "kompetitor_total": 31,
+          "trafik": 89.5,
+          "sewa_jt": 29.0,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 6.9
+        }
+      ]
+    },
+    {
+      "id": "kartasura-sukoharjo",
+      "nama": "Kartasura (Koridor UMS)",
+      "kota": "Kab. Sukoharjo",
+      "zona": "solo-raya",
+      "koordinat": [
+        614.0,
+        336.0
+      ],
+      "anchor": "Dekat Kampus UMS & Simpang Tiga Kartasura",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 8910,
+      "umk_juta": 2.36,
+      "pengeluaran_per_kapita_rb": 1780,
+      "daya_beli_index": 77,
+      "aksesibilitas": 90,
+      "sewa_ruko_jt": 78,
+      "sewa_min_jt": 52,
+      "sewa_max_jt": 112,
+      "kompetitor": {
+        "coffee": 44,
+        "laundry": 37,
+        "retail": 29
+      },
+      "skor_sektor": {
+        "coffee": 46,
+        "laundry": 54,
+        "retail": 56
+      },
+      "daya_beli_growth": 12.1,
+      "kompetitor_growth": 23.4,
+      "sewa_kenaikan_6b": 8.5,
+      "kejenuhan_saat_ini": 82,
+      "kejenuhan_6b": 87,
+      "catatan": "Trafik mahasiswa UMS tinggi, namun pembukaan gerai kopi dan laundry 2 tahun terakhir sudah terlalu jenuh.",
+      "skor_peluang": 51,
+      "kompetitor_total": 110,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 68.5,
+          "kompetitor_total": 89,
+          "trafik": 95.6,
+          "sewa_jt": 65.7,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 68.7,
+          "kompetitor_total": 90,
+          "trafik": 98.0,
+          "sewa_jt": 66.2,
+          "pertumbuhan_daya_beli_pct": 0.3,
+          "pertumbuhan_kompetitor_pct": 1.1
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 69.3,
+          "kompetitor_total": 91,
+          "trafik": 114.8,
+          "sewa_jt": 66.8,
+          "pertumbuhan_daya_beli_pct": 1.2,
+          "pertumbuhan_kompetitor_pct": 2.2
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 69.8,
+          "kompetitor_total": 92,
+          "trafik": 118.1,
+          "sewa_jt": 67.3,
+          "pertumbuhan_daya_beli_pct": 1.9,
+          "pertumbuhan_kompetitor_pct": 3.4
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 70.1,
+          "kompetitor_total": 93,
+          "trafik": 102.7,
+          "sewa_jt": 67.8,
+          "pertumbuhan_daya_beli_pct": 2.3,
+          "pertumbuhan_kompetitor_pct": 4.5
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 70.7,
+          "kompetitor_total": 94,
+          "trafik": 101.4,
+          "sewa_jt": 68.4,
+          "pertumbuhan_daya_beli_pct": 3.2,
+          "pertumbuhan_kompetitor_pct": 5.6
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 71.4,
+          "kompetitor_total": 95,
+          "trafik": 99.6,
+          "sewa_jt": 68.9,
+          "pertumbuhan_daya_beli_pct": 4.2,
+          "pertumbuhan_kompetitor_pct": 6.7
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 72.2,
+          "kompetitor_total": 95,
+          "trafik": 132.5,
+          "sewa_jt": 69.5,
+          "pertumbuhan_daya_beli_pct": 5.4,
+          "pertumbuhan_kompetitor_pct": 6.7
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 72.3,
+          "kompetitor_total": 96,
+          "trafik": 128.9,
+          "sewa_jt": 70.0,
+          "pertumbuhan_daya_beli_pct": 5.5,
+          "pertumbuhan_kompetitor_pct": 7.9
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 72.1,
+          "kompetitor_total": 97,
+          "trafik": 106.1,
+          "sewa_jt": 70.5,
+          "pertumbuhan_daya_beli_pct": 5.3,
+          "pertumbuhan_kompetitor_pct": 9.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 72.2,
+          "kompetitor_total": 98,
+          "trafik": 107.4,
+          "sewa_jt": 71.1,
+          "pertumbuhan_daya_beli_pct": 5.4,
+          "pertumbuhan_kompetitor_pct": 10.1
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 72.7,
+          "kompetitor_total": 99,
+          "trafik": 120.9,
+          "sewa_jt": 71.6,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 11.2
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 72.5,
+          "kompetitor_total": 100,
+          "trafik": 94.9,
+          "sewa_jt": 72.1,
+          "pertumbuhan_daya_beli_pct": 5.8,
+          "pertumbuhan_kompetitor_pct": 12.4
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 73.1,
+          "kompetitor_total": 101,
+          "trafik": 98.3,
+          "sewa_jt": 72.7,
+          "pertumbuhan_daya_beli_pct": 6.7,
+          "pertumbuhan_kompetitor_pct": 13.5
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 74.1,
+          "kompetitor_total": 102,
+          "trafik": 115.9,
+          "sewa_jt": 73.2,
+          "pertumbuhan_daya_beli_pct": 8.2,
+          "pertumbuhan_kompetitor_pct": 14.6
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 74.8,
+          "kompetitor_total": 103,
+          "trafik": 119.6,
+          "sewa_jt": 73.7,
+          "pertumbuhan_daya_beli_pct": 9.2,
+          "pertumbuhan_kompetitor_pct": 15.7
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 75.0,
+          "kompetitor_total": 104,
+          "trafik": 104.0,
+          "sewa_jt": 74.3,
+          "pertumbuhan_daya_beli_pct": 9.5,
+          "pertumbuhan_kompetitor_pct": 16.9
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 75.3,
+          "kompetitor_total": 105,
+          "trafik": 102.0,
+          "sewa_jt": 74.8,
+          "pertumbuhan_daya_beli_pct": 9.9,
+          "pertumbuhan_kompetitor_pct": 18.0
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 75.5,
+          "kompetitor_total": 105,
+          "trafik": 99.2,
+          "sewa_jt": 75.3,
+          "pertumbuhan_daya_beli_pct": 10.2,
+          "pertumbuhan_kompetitor_pct": 18.0
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 76.1,
+          "kompetitor_total": 106,
+          "trafik": 131.3,
+          "sewa_jt": 75.9,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 19.1
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 76.1,
+          "kompetitor_total": 107,
+          "trafik": 127.4,
+          "sewa_jt": 76.4,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 20.2
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 76.0,
+          "kompetitor_total": 108,
+          "trafik": 104.9,
+          "sewa_jt": 76.9,
+          "pertumbuhan_daya_beli_pct": 10.9,
+          "pertumbuhan_kompetitor_pct": 21.3
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 76.4,
+          "kompetitor_total": 109,
+          "trafik": 107.0,
+          "sewa_jt": 77.5,
+          "pertumbuhan_daya_beli_pct": 11.5,
+          "pertumbuhan_kompetitor_pct": 22.5
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 77.3,
+          "kompetitor_total": 110,
+          "trafik": 121.5,
+          "sewa_jt": 78.0,
+          "pertumbuhan_daya_beli_pct": 12.8,
+          "pertumbuhan_kompetitor_pct": 23.6
+        }
+      ]
+    },
+    {
+      "id": "tembalang-semarang",
+      "nama": "Tembalang (Koridor Undip)",
+      "kota": "Kota Semarang",
+      "zona": "semarang-raya",
+      "koordinat": [
+        540.0,
+        212.0
+      ],
+      "anchor": "Dekat Kampus Undip & Polines",
+      "tipe_area": "Kampus",
+      "kepadatan_penduduk": 8740,
+      "umk_juta": 3.45,
+      "pengeluaran_per_kapita_rb": 2120,
+      "daya_beli_index": 87,
+      "aksesibilitas": 92,
+      "sewa_ruko_jt": 96,
+      "sewa_min_jt": 64,
+      "sewa_max_jt": 138,
+      "kompetitor": {
+        "coffee": 54,
+        "laundry": 42,
+        "retail": 31
+      },
+      "skor_sektor": {
+        "coffee": 43,
+        "laundry": 52,
+        "retail": 58
+      },
+      "daya_beli_growth": 13.9,
+      "kompetitor_growth": 26.8,
+      "sewa_kenaikan_6b": 9.4,
+      "kejenuhan_saat_ini": 88,
+      "kejenuhan_6b": 93,
+      "catatan": "Kepadatan gerai F&B tertinggi se-Jateng; perang harga ketat dan sewa ruko melonjak tajam.",
+      "skor_peluang": 50,
+      "kompetitor_total": 127,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 75.9,
+          "kompetitor_total": 100,
+          "trafik": 96.2,
+          "sewa_jt": 79.5,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 76.4,
+          "kompetitor_total": 101,
+          "trafik": 99.1,
+          "sewa_jt": 80.3,
+          "pertumbuhan_daya_beli_pct": 0.7,
+          "pertumbuhan_kompetitor_pct": 1.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 77.3,
+          "kompetitor_total": 102,
+          "trafik": 116.6,
+          "sewa_jt": 81.0,
+          "pertumbuhan_daya_beli_pct": 1.8,
+          "pertumbuhan_kompetitor_pct": 2.0
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 78.1,
+          "kompetitor_total": 104,
+          "trafik": 120.2,
+          "sewa_jt": 81.7,
+          "pertumbuhan_daya_beli_pct": 2.9,
+          "pertumbuhan_kompetitor_pct": 4.0
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 78.5,
+          "kompetitor_total": 105,
+          "trafik": 104.7,
+          "sewa_jt": 82.4,
+          "pertumbuhan_daya_beli_pct": 3.4,
+          "pertumbuhan_kompetitor_pct": 5.0
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 79.1,
+          "kompetitor_total": 106,
+          "trafik": 103.2,
+          "sewa_jt": 83.1,
+          "pertumbuhan_daya_beli_pct": 4.2,
+          "pertumbuhan_kompetitor_pct": 6.0
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 79.7,
+          "kompetitor_total": 107,
+          "trafik": 101.0,
+          "sewa_jt": 83.8,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 7.0
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 80.5,
+          "kompetitor_total": 108,
+          "trafik": 133.8,
+          "sewa_jt": 84.6,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 8.0
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 80.6,
+          "kompetitor_total": 109,
+          "trafik": 129.9,
+          "sewa_jt": 85.3,
+          "pertumbuhan_daya_beli_pct": 6.2,
+          "pertumbuhan_kompetitor_pct": 9.0
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 80.5,
+          "kompetitor_total": 111,
+          "trafik": 106.7,
+          "sewa_jt": 86.0,
+          "pertumbuhan_daya_beli_pct": 6.1,
+          "pertumbuhan_kompetitor_pct": 11.0
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 80.8,
+          "kompetitor_total": 112,
+          "trafik": 108.3,
+          "sewa_jt": 86.7,
+          "pertumbuhan_daya_beli_pct": 6.5,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 81.6,
+          "kompetitor_total": 113,
+          "trafik": 122.4,
+          "sewa_jt": 87.4,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 13.0
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 81.6,
+          "kompetitor_total": 114,
+          "trafik": 96.5,
+          "sewa_jt": 88.1,
+          "pertumbuhan_daya_beli_pct": 7.5,
+          "pertumbuhan_kompetitor_pct": 14.0
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 82.4,
+          "kompetitor_total": 115,
+          "trafik": 100.2,
+          "sewa_jt": 88.8,
+          "pertumbuhan_daya_beli_pct": 8.6,
+          "pertumbuhan_kompetitor_pct": 15.0
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 83.5,
+          "kompetitor_total": 116,
+          "trafik": 118.1,
+          "sewa_jt": 89.6,
+          "pertumbuhan_daya_beli_pct": 10.0,
+          "pertumbuhan_kompetitor_pct": 16.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 84.2,
+          "kompetitor_total": 118,
+          "trafik": 121.5,
+          "sewa_jt": 90.3,
+          "pertumbuhan_daya_beli_pct": 10.9,
+          "pertumbuhan_kompetitor_pct": 18.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 84.3,
+          "kompetitor_total": 119,
+          "trafik": 105.3,
+          "sewa_jt": 91.0,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 19.0
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 84.5,
+          "kompetitor_total": 120,
+          "trafik": 102.8,
+          "sewa_jt": 91.7,
+          "pertumbuhan_daya_beli_pct": 11.3,
+          "pertumbuhan_kompetitor_pct": 20.0
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 84.8,
+          "kompetitor_total": 121,
+          "trafik": 99.8,
+          "sewa_jt": 92.4,
+          "pertumbuhan_daya_beli_pct": 11.7,
+          "pertumbuhan_kompetitor_pct": 21.0
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 85.5,
+          "kompetitor_total": 122,
+          "trafik": 132.3,
+          "sewa_jt": 93.1,
+          "pertumbuhan_daya_beli_pct": 12.6,
+          "pertumbuhan_kompetitor_pct": 22.0
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 85.7,
+          "kompetitor_total": 123,
+          "trafik": 128.7,
+          "sewa_jt": 93.9,
+          "pertumbuhan_daya_beli_pct": 12.9,
+          "pertumbuhan_kompetitor_pct": 23.0
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 85.8,
+          "kompetitor_total": 125,
+          "trafik": 106.3,
+          "sewa_jt": 94.6,
+          "pertumbuhan_daya_beli_pct": 13.0,
+          "pertumbuhan_kompetitor_pct": 25.0
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 86.6,
+          "kompetitor_total": 126,
+          "trafik": 108.8,
+          "sewa_jt": 95.3,
+          "pertumbuhan_daya_beli_pct": 14.1,
+          "pertumbuhan_kompetitor_pct": 26.0
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 87.7,
+          "kompetitor_total": 127,
+          "trafik": 123.7,
+          "sewa_jt": 96.0,
+          "pertumbuhan_daya_beli_pct": 15.5,
+          "pertumbuhan_kompetitor_pct": 27.0
+        }
+      ]
+    },
+    {
+      "id": "simpang-lima-semarang",
+      "nama": "Simpang Lima (Pandanaran)",
+      "kota": "Kota Semarang",
+      "zona": "semarang-raya",
+      "koordinat": [
+        526.0,
+        182.0
+      ],
+      "anchor": "CBD Semarang & Pusat Perkantoran",
+      "tipe_area": "Komersial",
+      "kepadatan_penduduk": 11400,
+      "umk_juta": 3.45,
+      "pengeluaran_per_kapita_rb": 2280,
+      "daya_beli_index": 92,
+      "aksesibilitas": 95,
+      "sewa_ruko_jt": 148,
+      "sewa_min_jt": 95,
+      "sewa_max_jt": 215,
+      "kompetitor": {
+        "coffee": 49,
+        "laundry": 24,
+        "retail": 38
+      },
+      "skor_sektor": {
+        "coffee": 35,
+        "laundry": 42,
+        "retail": 44
+      },
+      "daya_beli_growth": 10.5,
+      "kompetitor_growth": 21.2,
+      "sewa_kenaikan_6b": 10.2,
+      "kejenuhan_saat_ini": 91,
+      "kejenuhan_6b": 95,
+      "catatan": "Sewa ruko sangat mahal untuk skala UMKM awal; didominasi jaringan nasional & franchise besar.",
+      "skor_peluang": 40,
+      "kompetitor_total": 111,
+      "seri_bulanan": [
+        {
+          "bulan": "Jan 2025",
+          "daya_beli": 82.7,
+          "kompetitor_total": 92,
+          "trafik": 105.2,
+          "sewa_jt": 120.9,
+          "pertumbuhan_daya_beli_pct": 0.0,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Feb 2025",
+          "daya_beli": 83.3,
+          "kompetitor_total": 92,
+          "trafik": 108.8,
+          "sewa_jt": 122.1,
+          "pertumbuhan_daya_beli_pct": 0.7,
+          "pertumbuhan_kompetitor_pct": 0.0
+        },
+        {
+          "bulan": "Mar 2025",
+          "daya_beli": 84.3,
+          "kompetitor_total": 93,
+          "trafik": 128.2,
+          "sewa_jt": 123.2,
+          "pertumbuhan_daya_beli_pct": 1.9,
+          "pertumbuhan_kompetitor_pct": 1.1
+        },
+        {
+          "bulan": "Apr 2025",
+          "daya_beli": 85.1,
+          "kompetitor_total": 94,
+          "trafik": 132.3,
+          "sewa_jt": 124.4,
+          "pertumbuhan_daya_beli_pct": 2.9,
+          "pertumbuhan_kompetitor_pct": 2.2
+        },
+        {
+          "bulan": "Mei 2025",
+          "daya_beli": 85.2,
+          "kompetitor_total": 95,
+          "trafik": 115.0,
+          "sewa_jt": 125.6,
+          "pertumbuhan_daya_beli_pct": 3.0,
+          "pertumbuhan_kompetitor_pct": 3.3
+        },
+        {
+          "bulan": "Jun 2025",
+          "daya_beli": 85.6,
+          "kompetitor_total": 96,
+          "trafik": 112.9,
+          "sewa_jt": 126.8,
+          "pertumbuhan_daya_beli_pct": 3.5,
+          "pertumbuhan_kompetitor_pct": 4.3
+        },
+        {
+          "bulan": "Jul 2025",
+          "daya_beli": 86.0,
+          "kompetitor_total": 97,
+          "trafik": 117.0,
+          "sewa_jt": 128.0,
+          "pertumbuhan_daya_beli_pct": 4.0,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Agu 2025",
+          "daya_beli": 86.6,
+          "kompetitor_total": 97,
+          "trafik": 137.4,
+          "sewa_jt": 129.1,
+          "pertumbuhan_daya_beli_pct": 4.7,
+          "pertumbuhan_kompetitor_pct": 5.4
+        },
+        {
+          "bulan": "Sep 2025",
+          "daya_beli": 86.6,
+          "kompetitor_total": 98,
+          "trafik": 133.4,
+          "sewa_jt": 130.3,
+          "pertumbuhan_daya_beli_pct": 4.7,
+          "pertumbuhan_kompetitor_pct": 6.5
+        },
+        {
+          "bulan": "Okt 2025",
+          "daya_beli": 86.4,
+          "kompetitor_total": 99,
+          "trafik": 116.4,
+          "sewa_jt": 131.5,
+          "pertumbuhan_daya_beli_pct": 4.5,
+          "pertumbuhan_kompetitor_pct": 7.6
+        },
+        {
+          "bulan": "Nov 2025",
+          "daya_beli": 86.8,
+          "kompetitor_total": 100,
+          "trafik": 118.6,
+          "sewa_jt": 132.7,
+          "pertumbuhan_daya_beli_pct": 5.0,
+          "pertumbuhan_kompetitor_pct": 8.7
+        },
+        {
+          "bulan": "Des 2025",
+          "daya_beli": 87.7,
+          "kompetitor_total": 101,
+          "trafik": 134.4,
+          "sewa_jt": 133.8,
+          "pertumbuhan_daya_beli_pct": 6.0,
+          "pertumbuhan_kompetitor_pct": 9.8
+        },
+        {
+          "bulan": "Jan 2026",
+          "daya_beli": 87.7,
+          "kompetitor_total": 102,
+          "trafik": 106.3,
+          "sewa_jt": 135.0,
+          "pertumbuhan_daya_beli_pct": 6.0,
+          "pertumbuhan_kompetitor_pct": 10.9
+        },
+        {
+          "bulan": "Feb 2026",
+          "daya_beli": 88.4,
+          "kompetitor_total": 103,
+          "trafik": 110.3,
+          "sewa_jt": 136.2,
+          "pertumbuhan_daya_beli_pct": 6.9,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Mar 2026",
+          "daya_beli": 89.4,
+          "kompetitor_total": 103,
+          "trafik": 129.5,
+          "sewa_jt": 137.4,
+          "pertumbuhan_daya_beli_pct": 8.1,
+          "pertumbuhan_kompetitor_pct": 12.0
+        },
+        {
+          "bulan": "Apr 2026",
+          "daya_beli": 89.9,
+          "kompetitor_total": 104,
+          "trafik": 132.8,
+          "sewa_jt": 138.6,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 13.0
+        },
+        {
+          "bulan": "Mei 2026",
+          "daya_beli": 89.6,
+          "kompetitor_total": 105,
+          "trafik": 114.6,
+          "sewa_jt": 139.7,
+          "pertumbuhan_daya_beli_pct": 8.3,
+          "pertumbuhan_kompetitor_pct": 14.1
+        },
+        {
+          "bulan": "Jun 2026",
+          "daya_beli": 89.7,
+          "kompetitor_total": 106,
+          "trafik": 111.7,
+          "sewa_jt": 140.9,
+          "pertumbuhan_daya_beli_pct": 8.5,
+          "pertumbuhan_kompetitor_pct": 15.2
+        },
+        {
+          "bulan": "Jul 2026",
+          "daya_beli": 89.9,
+          "kompetitor_total": 107,
+          "trafik": 115.5,
+          "sewa_jt": 142.1,
+          "pertumbuhan_daya_beli_pct": 8.7,
+          "pertumbuhan_kompetitor_pct": 16.3
+        },
+        {
+          "bulan": "Agu 2026",
+          "daya_beli": 90.7,
+          "kompetitor_total": 108,
+          "trafik": 136.2,
+          "sewa_jt": 143.3,
+          "pertumbuhan_daya_beli_pct": 9.7,
+          "pertumbuhan_kompetitor_pct": 17.4
+        },
+        {
+          "bulan": "Sep 2026",
+          "daya_beli": 91.0,
+          "kompetitor_total": 108,
+          "trafik": 133.0,
+          "sewa_jt": 144.5,
+          "pertumbuhan_daya_beli_pct": 10.0,
+          "pertumbuhan_kompetitor_pct": 17.4
+        },
+        {
+          "bulan": "Okt 2026",
+          "daya_beli": 91.2,
+          "kompetitor_total": 109,
+          "trafik": 116.9,
+          "sewa_jt": 145.6,
+          "pertumbuhan_daya_beli_pct": 10.3,
+          "pertumbuhan_kompetitor_pct": 18.5
+        },
+        {
+          "bulan": "Nov 2026",
+          "daya_beli": 91.9,
+          "kompetitor_total": 110,
+          "trafik": 119.8,
+          "sewa_jt": 146.8,
+          "pertumbuhan_daya_beli_pct": 11.1,
+          "pertumbuhan_kompetitor_pct": 19.6
+        },
+        {
+          "bulan": "Des 2026",
+          "daya_beli": 92.9,
+          "kompetitor_total": 111,
+          "trafik": 136.0,
+          "sewa_jt": 148.0,
+          "pertumbuhan_daya_beli_pct": 12.3,
+          "pertumbuhan_kompetitor_pct": 20.7
+        }
+      ]
+    }
+  ],
+  "kalender_musiman": [
+    {
+      "bulan": "Jan",
+      "indeks_pembukaan": 58,
+      "coffee": 62,
+      "laundry": 64,
+      "retail": 66,
+      "momen": "Pasca Libur Tahun Baru",
+      "catatan": "Konsumsi rumah tangga melambat sementara setelah belanja akhir tahun; waktu ideal survei lokasi & negosiasi sewa.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 54,
+          "trafik": 59,
+          "gerai_baru": 76
+        },
+        "2026": {
+          "pembukaan": 60,
+          "trafik": 67,
+          "gerai_baru": 93
+        }
+      }
+    },
+    {
+      "bulan": "Feb",
+      "indeks_pembukaan": 64,
+      "coffee": 67,
+      "laundry": 69,
+      "retail": 70,
+      "momen": "Awal Semester Genap & Persiapan Puasa",
+      "catatan": "Mahasiswa kembali ke kota studi (Semarang, Solo, Salatiga, Purwokerto), mulai ada kenaikan transaksi mingguan.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 59,
+          "trafik": 64,
+          "gerai_baru": 83
+        },
+        "2026": {
+          "pembukaan": 66,
+          "trafik": 72,
+          "gerai_baru": 102
+        }
+      }
+    },
+    {
+      "bulan": "Mar",
+      "indeks_pembukaan": 86,
+      "coffee": 88,
+      "laundry": 78,
+      "retail": 91,
+      "momen": "Ramadan & Buka Bersama",
+      "catatan": "Lonjakan trafik sore–malam pada Coffee Shop/F&B (+29%) dan kebutuhan sembako/parsel di sektor Retail (+34%).",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 80,
+          "trafik": 81,
+          "gerai_baru": 112
+        },
+        "2026": {
+          "pembukaan": 88,
+          "trafik": 89,
+          "gerai_baru": 136
+        }
+      }
+    },
+    {
+      "bulan": "Apr",
+      "indeks_pembukaan": 81,
+      "coffee": 85,
+      "laundry": 89,
+      "retail": 94,
+      "momen": "Idulfitri & Arus Mudik Jateng",
+      "catatan": "Jawa Tengah menjadi tujuan utama pemudik; Laundry pasca-mudik & Retail oleh-oleh mencatat omzet tertinggi semester I.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 77,
+          "trafik": 84,
+          "gerai_baru": 108
+        },
+        "2026": {
+          "pembukaan": 83,
+          "trafik": 92,
+          "gerai_baru": 129
+        }
+      }
+    },
+    {
+      "bulan": "Mei",
+      "indeks_pembukaan": 70,
+      "coffee": 73,
+      "laundry": 75,
+      "retail": 74,
+      "momen": "Normalisasi Pasca Lebaran",
+      "catatan": "Aktivitas kampus & industri kembali normal; pembukaan gerai baru stabil dengan persaingan moderat.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 65,
+          "trafik": 69,
+          "gerai_baru": 91
+        },
+        "2026": {
+          "pembukaan": 72,
+          "trafik": 77,
+          "gerai_baru": 112
+        }
+      }
+    },
+    {
+      "bulan": "Jun",
+      "indeks_pembukaan": 74,
+      "coffee": 78,
+      "laundry": 71,
+      "retail": 79,
+      "momen": "Libur Sekolah & Wisuda Tengah Tahun",
+      "catatan": "Wisata keluarga di koridor Solo, Magelang, & Semarang mendorong trafik F&B akhir pekan.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 68,
+          "trafik": 71,
+          "gerai_baru": 95
+        },
+        "2026": {
+          "pembukaan": 76,
+          "trafik": 79,
+          "gerai_baru": 118
+        }
+      }
+    },
+    {
+      "bulan": "Jul",
+      "indeks_pembukaan": 84,
+      "coffee": 76,
+      "laundry": 79,
+      "retail": 82,
+      "momen": "Pra-Tahun Ajaran Baru",
+      "catatan": "Pelaku UMKM gencar membuka gerai baru (+22%) untuk menangkap gelombang mahasiswa & siswa baru.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 80,
+          "trafik": 74,
+          "gerai_baru": 112
+        },
+        "2026": {
+          "pembukaan": 86,
+          "trafik": 82,
+          "gerai_baru": 133
+        }
+      }
+    },
+    {
+      "bulan": "Agu",
+      "indeks_pembukaan": 96,
+      "coffee": 94,
+      "laundry": 97,
+      "retail": 89,
+      "momen": "Tahun Ajaran Baru Mahasiswa",
+      "catatan": "Puncak tahunan pembukaan usaha & lonjakan trafik (+38% di zona kampus Undip, UNS, Unsoed, UKSW, UMS).",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 91,
+          "trafik": 88,
+          "gerai_baru": 127
+        },
+        "2026": {
+          "pembukaan": 98,
+          "trafik": 96,
+          "gerai_baru": 152
+        }
+      }
+    },
+    {
+      "bulan": "Sep",
+      "indeks_pembukaan": 91,
+      "coffee": 92,
+      "laundry": 94,
+      "retail": 85,
+      "momen": "Masa Aktif Kuliah & Orientasi",
+      "catatan": "Kebiasaan nongkrong & langganan laundry mahasiswa baru terbentuk pada bulan ini; tingkat retensi paling tinggi.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 85,
+          "trafik": 85,
+          "gerai_baru": 119
+        },
+        "2026": {
+          "pembukaan": 93,
+          "trafik": 93,
+          "gerai_baru": 144
+        }
+      }
+    },
+    {
+      "bulan": "Okt",
+      "indeks_pembukaan": 75,
+      "coffee": 79,
+      "laundry": 80,
+      "retail": 77,
+      "momen": "Musim Hujan Awal",
+      "catatan": "Musim hujan memicu lonjakan permintaan jasa Laundry kiloan & pengering cepat (+18% di kota padat).",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 71,
+          "trafik": 74,
+          "gerai_baru": 99
+        },
+        "2026": {
+          "pembukaan": 77,
+          "trafik": 82,
+          "gerai_baru": 119
+        }
+      }
+    },
+    {
+      "bulan": "Nov",
+      "indeks_pembukaan": 78,
+      "coffee": 81,
+      "laundry": 83,
+      "retail": 84,
+      "momen": "Puncak Musim Hujan & Promo 11.11",
+      "catatan": "Permintaan delivery F&B & laundry terus meningkat; pembukaan ritel persiapan akhir tahun mulai berjalan.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 73,
+          "trafik": 78,
+          "gerai_baru": 102
+        },
+        "2026": {
+          "pembukaan": 80,
+          "trafik": 86,
+          "gerai_baru": 124
+        }
+      }
+    },
+    {
+      "bulan": "Des",
+      "indeks_pembukaan": 89,
+      "coffee": 95,
+      "laundry": 86,
+      "retail": 96,
+      "momen": "Libur Nataru & Akhir Tahun",
+      "catatan": "Puncak trafik Coffee Shop & Retail sepanjang tahun di pusat kota wisata dan jalur Pantura–Solo Raya.",
+      "per_tahun": {
+        "2025": {
+          "pembukaan": 83,
+          "trafik": 87,
+          "gerai_baru": 116
+        },
+        "2026": {
+          "pembukaan": 91,
+          "trafik": 95,
+          "gerai_baru": 141
+        }
+      }
+    }
+  ],
+  "korelasi_faktor": [
+    {
+      "wilayah": "Kota Semarang",
+      "skor_kampus_industri": 92,
+      "skor_perumahan": 68,
+      "faktor_utama": "Undip, Polines, Kawasan Industri"
+    },
+    {
+      "wilayah": "Kota Surakarta",
+      "skor_kampus_industri": 90,
+      "skor_perumahan": 66,
+      "faktor_utama": "UNS, Stasiun Balapan, Pusat Event"
+    },
+    {
+      "wilayah": "Kab. Banyumas",
+      "skor_kampus_industri": 88,
+      "skor_perumahan": 59,
+      "faktor_utama": "Unsoed & Stasiun Purwokerto"
+    },
+    {
+      "wilayah": "Kota Salatiga",
+      "skor_kampus_industri": 86,
+      "skor_perumahan": 61,
+      "faktor_utama": "UKSW & Akses Tol Bawen–Salatiga"
+    },
+    {
+      "wilayah": "Kab. Sukoharjo",
+      "skor_kampus_industri": 85,
+      "skor_perumahan": 58,
+      "faktor_utama": "UMS Kartasura & Tekstil"
+    },
+    {
+      "wilayah": "Kab. Kudus",
+      "skor_kampus_industri": 83,
+      "skor_perumahan": 62,
+      "faktor_utama": "Industri Kretek & UMK Kudus"
+    },
+    {
+      "wilayah": "Kota Magelang",
+      "skor_kampus_industri": 79,
+      "skor_perumahan": 57,
+      "faktor_utama": "Untidar & Kawasan Akmil"
+    },
+    {
+      "wilayah": "Kab. Semarang",
+      "skor_kampus_industri": 80,
+      "skor_perumahan": 56,
+      "faktor_utama": "Koridor Pabrik Ungaran–Bawen"
+    },
+    {
+      "wilayah": "Kota Tegal",
+      "skor_kampus_industri": 77,
+      "skor_perumahan": 55,
+      "faktor_utama": "Stasiun Tegal & Pelabuhan"
+    }
+  ],
+  "akurasi_model": [
+    {
+      "metrik": "Estimasi Harga Sewa Ruko / m²",
+      "model_loka": "MAPE 3,8%",
+      "baseline": "MAPE 9,4% (Linear)",
+      "mae_loka": "Rp 28 rb/m²",
+      "mae_base": "Rp 71 rb/m²",
+      "r2_loka": "0,92",
+      "r2_base": "0,71",
+      "keunggulan": "+59% lebih akurat"
+    },
+    {
+      "metrik": "Tingkat Kejenuhan Kompetitor (%)",
+      "model_loka": "MAPE 4,2%",
+      "baseline": "MAPE 11,1% (Naive)",
+      "mae_loka": "2,1 poin %",
+      "mae_base": "5,6 poin %",
+      "r2_loka": "0,89",
+      "r2_base": "0,64",
+      "keunggulan": "+62% lebih akurat"
+    },
+    {
+      "metrik": "Indeks Daya Beli Wilayah",
+      "model_loka": "MAPE 2,9%",
+      "baseline": "MAPE 7,6% (Moving Avg)",
+      "mae_loka": "1,9 indeks",
+      "mae_base": "4,8 indeks",
+      "r2_loka": "0,94",
+      "r2_base": "0,76",
+      "keunggulan": "+61% lebih akurat"
+    },
+    {
+      "metrik": "Trafik Musiman Kampus & Industri",
+      "model_loka": "MAPE 4,6%",
+      "baseline": "MAPE 13,5% (Rata-rata)",
+      "mae_loka": "3,2 poin",
+      "mae_base": "9,4 poin",
+      "r2_loka": "0,90",
+      "r2_base": "0,58",
+      "keunggulan": "+66% lebih akurat"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "kecamatan_bps": [
+    "Banyumanik",
+    "Candisari",
+    "Gajahmungkur",
+    "Gayamsari",
+    "Genuk",
+    "Gunungpati",
+    "Mijen",
+    "Ngaliyan",
+    "Pedurungan",
+    "Semarang Barat",
+    "Semarang Selatan",
+    "Semarang Tengah",
+    "Semarang Timur",
+    "Semarang Utara",
+    "Tembalang",
+    "Tugu"
+  ],
+  "bobot_dasar": {
+    "kafe": {
+      "label": "Kedai Kopi / Kafe",
+      "kepadatan": 0.25,
+      "kompetitor_inv": 0.20,
+      "aksesibilitas": 0.25,
+      "daya_beli": 0.30
+    },
+    "warung": {
+      "label": "Warung Makan / Restoran Kecil",
+      "kepadatan": 0.35,
+      "kompetitor_inv": 0.25,
+      "aksesibilitas": 0.20,
+      "daya_beli": 0.20
+    },
+    "minuman": {
+      "label": "Kedai Minuman / Jajanan",
+      "kepadatan": 0.30,
+      "kompetitor_inv": 0.20,
+      "aksesibilitas": 0.30,
+      "daya_beli": 0.20
+    }
+  },
+  "bobot_segmen": {
+    "umum": {
+      "label": "Umum (Semua Segmen)",
+      "bonus_kampus": 0.0,
+      "bonus_kantor_industri": 0.0
+    },
+    "mahasiswa": {
+      "label": "Mahasiswa (Kampus & Kos)",
+      "bonus_kampus": 0.20,
+      "bonus_kantor_industri": 0.0
+    },
+    "kantoran": {
+      "label": "Pekerja Kantoran & Industri",
+      "bonus_kampus": 0.0,
+      "bonus_kantor_industri": 0.20
+    }
+  },
+  "ambang_peta": {
+    "hijau_min": 65,
+    "kuning_min": 40
+  },
+  "parameter_bisnis_awal": {
+    "kafe": {
+      "harga_rata_porsi": 28000,
+      "margin_kotor": 0.62,
+      "gaji_bulanan": 12000000,
+      "biaya_lain_bulanan": 4500000,
+      "biaya_renovasi_alat": 85000000,
+      "tangkapan_pasar": 0.0008,
+      "hari_buka": 28
+    },
+    "warung": {
+      "harga_rata_porsi": 22000,
+      "margin_kotor": 0.48,
+      "gaji_bulanan": 9500000,
+      "biaya_lain_bulanan": 3500000,
+      "biaya_renovasi_alat": 55000000,
+      "tangkapan_pasar": 0.0012,
+      "hari_buka": 28
+    },
+    "minuman": {
+      "harga_rata_porsi": 15000,
+      "margin_kotor": 0.65,
+      "gaji_bulanan": 6500000,
+      "biaya_lain_bulanan": 2500000,
+      "biaya_renovasi_alat": 35000000,
+      "tangkapan_pasar": 0.0011,
+      "hari_buka": 28
+    }
+  }
+}
